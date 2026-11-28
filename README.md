@@ -16,6 +16,10 @@ Open to UX/UI, frontend, e-commerce and digital product opportunities, selected 
 
 - **[GroBro v2.8.2 — merged and released MQTT security contributions](https://github.com/robertzaage/GroBro/releases/tag/v2.8.2)** — optional TLS certificate and hostname verification and structured MQTT troubleshooting documentation.
 
+- **[Linux Dual WAN Failover — upstream contributions adopted](https://github.com/fidpa/linux-dual-wan-failover/releases/tag/v0.15.5)** — four adopted PRs, three resolved bug reports and collaboration-driven improvements spanning seven releases.
+- **[Infrastructure HA Monitor v1.1.0](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.1.0)** — hardware-validated WAN resilience monitoring, historical diagnostics and 112 passing tests.
+- **[GroBro authenticated Docker Compose deployment](https://github.com/robertzaage/GroBro/pull/244)** — third merged contribution to the project.
+
 ## Start here
 
 - **Hiring & product teams:** [Professional background](#background) · [Skills](#skills--technologies) · [UX and e-commerce projects](#uxui-design-and-e-commerce)
@@ -168,9 +172,9 @@ A complementary, community-maintained IR receiver add-on extends the infrared fu
 
 ### Infrastructure HA Monitor — Distributed Infrastructure Observability
 
-**Status:** Released v1.0.0 · two-host validation
+**Status:** Released v1.1.0 · two-host foundation · WAN monitoring validated
 
-Distributed infrastructure monitoring and incident correlation; 69 passing tests at initial release.
+Distributed infrastructure monitoring, incident correlation and dual-WAN diagnostics; 112 passing tests at v1.1.0.
 
 [Explore Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor)
 
@@ -202,11 +206,54 @@ Designed and developed a distributed monitoring system in response to intermitte
 
 </details>
 
+**Recent milestone — [v1.1.0: Network Resilience](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.1.0)**
+
+Released November 28, 2026.
+
+Introduced optional read-only WAN resilience monitoring, historical network quality diagnostics and integration with Linux Dual WAN Failover.
+
+| Validation | Recorded outcome |
+| --- | --- |
+| Automated testing | 112 tests passed |
+| GitHub Actions | All six CI jobs passed |
+| WAN monitoring | 53 Home Assistant entities |
+| Entity availability | 51 populated, two unknown, none unavailable |
+| Failover operation | 226 ms |
+| Failback operation | 214 ms |
+| Historical monitoring | Five recorded failovers and five failbacks |
+| Historical samples | 1,285 summary, quality and DNS records |
+
+<details>
+<summary><strong>Explore network resilience architecture and validation</strong></summary>
+
+- Optional read-only monitoring of live WAN state.
+- Primary and backup connection quality scores.
+- DNS, latency, jitter and packet loss diagnostics.
+- Historical failover and failback events.
+- Actual route-switch operation duration.
+- Atomic SQLite snapshot export.
+- Guarded systemd services and timers.
+- Native MQTT Discovery for Home Assistant.
+- Physical failover and reboot validation on earlier upstream versions.
+- Simulated WAN loss and automatic recovery validated on upstream v0.15.3.
+
+Measured switch durations describe routing operations, not total end-user outage durations.
+
+The implementation consumes upstream internal state and database structures; these are not guaranteed stable public APIs.
+
+Native HAOS runtime validation remains pending.
+
+[Detailed network resilience validation](https://github.com/ChristophKomenda/infrastructure-ha-monitor/blob/main/docs/network-resilience.md)
+
+</details>
+
+**Future direction:** Optional multi-layer resilience monitoring across gateway, host, application and energy infrastructure. UniFi gateway and backup-power monitoring are planned, not implemented capabilities.
+
 **Validation scope:** Live deployment on two Raspberry Pi hosts. Full clean-install testing, live MQTT TLS validation and long-term stability testing remain outstanding. Correlation identifies symptoms rather than proving root cause.
 
 **Impact:** Makes intermittent infrastructure failures easier to investigate through a unified, local monitoring workflow in Home Assistant.
 
-[**Explore Infrastructure HA Monitor →**](https://github.com/ChristophKomenda/infrastructure-ha-monitor) · [v1.0.0 release](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.0.0) · [CI workflows](https://github.com/ChristophKomenda/infrastructure-ha-monitor/actions)
+[**Explore Infrastructure HA Monitor →**](https://github.com/ChristophKomenda/infrastructure-ha-monitor) · [v1.1.0 release](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.1.0) · [CI workflows](https://github.com/ChristophKomenda/infrastructure-ha-monitor/actions)
 
 </details>
 
@@ -676,7 +723,7 @@ Observed median RSS overhead with diagnostics enabled was approximately **2.2%**
 
 ### GroBro — Secure MQTT & Solar Infrastructure
 
-**Status:** Two contributions merged and released in v2.8.2 · additional deployment PR under review
+**Status:** Three upstream contributions merged · two released in v2.8.2
 
 Optional MQTT certificate and hostname verification, secure deployment architecture and structured troubleshooting for local solar-energy integrations.
 
@@ -695,11 +742,13 @@ The work originated from a real Raspberry Pi 5 deployment using a dedicated TLS-
 
 Two contributions were merged and published in the official [GroBro v2.8.2 release](https://github.com/robertzaage/GroBro/releases/tag/v2.8.2).
 
+A third contribution, the authenticated Docker Compose deployment example, was subsequently merged on November 28, 2026.
+
 | Contribution | Status | Outcome |
 | --- | --- | --- |
 | [PR #247 — MQTT TLS verification](https://github.com/robertzaage/GroBro/pull/247) | Merged and released | Optional certificate and hostname verification |
 | [PR #246 — Troubleshooting guide](https://github.com/robertzaage/GroBro/pull/246) | Merged and released | Structured network and MQTT diagnostics |
-| [PR #244 — Authenticated Compose deployment](https://github.com/robertzaage/GroBro/pull/244) | Open; maintainer feedback addressed | Updated example using the released TLS verification functionality |
+| [PR #244 — Authenticated Compose deployment](https://github.com/robertzaage/GroBro/pull/244) | Merged November 28, 2026 | Updated example using the released TLS verification functionality |
 | [PR #245 — Certificate renewal](https://github.com/robertzaage/GroBro/pull/245) | Closed; discussion requested | Generic certificate lifecycle guidance proposed for community discussion |
 
 <details>
@@ -992,7 +1041,7 @@ Investigated a limitation in Inkcut's serial transport while bringing a legacy R
 
 ### Linux Dual WAN Failover — Network Reliability & Infrastructure Engineering
 
-**Status:** Four upstream draft PRs · local validation recorded · review pending
+**Status:** Four upstream PRs adopted into releases · three bug reports resolved
 
 Network resilience, systemd compatibility and NetworkManager gateway discovery for Linux-based dual-WAN deployments.
 
@@ -1055,14 +1104,96 @@ Separated the findings into four focused upstream contributions to simplify revi
 
 </details>
 
-**Validation scope:** All four PRs remained open drafts at the November 28, 2026 snapshot. Automatic failback, reboot recovery and complete route-concurrency behavior remain unverified. Combined deployment observations do not independently validate individual patches.
+**Upstream outcome — November 28, 2026**
 
-**Expected impact:** More reliable local network failover, clearer infrastructure configuration and improved resilience against gateway-discovery and route-management failures.
+All four contributions were incorporated into upstream releases by the maintainer. The original PRs were closed rather than directly merged, following the repository's single-commit release workflow.
 
-[**Explore all four upstream proposals**](https://github.com/fidpa/linux-dual-wan-failover/pulls?q=is%3Apr+author%3AChristophKomenda)
+Three additional hardware-validated bug reports were resolved in subsequent releases.
+
+| Release | Contribution or outcome |
+| --- | --- |
+| [v0.14.0](https://github.com/fidpa/linux-dual-wan-failover/releases/tag/v0.14.0) | Configuration and logging improvements |
+| [v0.15.0](https://github.com/fidpa/linux-dual-wan-failover/releases/tag/v0.15.0) | DHCP gateway discovery and state-aware route cleanup |
+| [v0.15.1](https://github.com/fidpa/linux-dual-wan-failover/releases/tag/v0.15.1) | Further route-guardian reliability improvements |
+| [v0.15.2](https://github.com/fidpa/linux-dual-wan-failover/releases/tag/v0.15.2) | Prometheus export initialization corrected |
+| [v0.15.3](https://github.com/fidpa/linux-dual-wan-failover/releases/tag/v0.15.3) | Runtime NetworkManager metrics and switch duration recording corrected |
+| [v0.15.4](https://github.com/fidpa/linux-dual-wan-failover/releases/tag/v0.15.4) | Maintainer-developed automatic route-metric reconciliation |
+| [v0.15.5](https://github.com/fidpa/linux-dual-wan-failover/releases/tag/v0.15.5) | Contributor workflow and development documentation updated |
+
+<details>
+<summary><strong>Explore resolved bug reports and maintainer collaboration</strong></summary>
+
+| Bug report | Outcome |
+| --- | --- |
+| [Issue #5](https://github.com/fidpa/linux-dual-wan-failover/issues/5) | Prometheus textfile export initialization fixed |
+| [Issue #6](https://github.com/fidpa/linux-dual-wan-failover/issues/6) | NetworkManager DHCP route-metric synchronization improved |
+| [Issue #7](https://github.com/fidpa/linux-dual-wan-failover/issues/7) | Missing switch duration and event reason recording corrected |
+
+**Practical validation**
+
+- Raspberry Pi 5 / Debian 13 / ARM64.
+- Ethernet primary WAN and iPhone Wi-Fi backup.
+- Physical failover and successful reboot recovery on earlier releases.
+- Controlled WAN-loss simulation on v0.15.3.
+- Automatic failover and failback without restarting the failover services.
+- End-to-end Home Assistant monitoring of historical switch events.
+- Recorded switch operations of 226 ms and 214 ms.
+
+**Contributor experience and sustainable collaboration**
+
+The v0.15.5 documentation-only release explicitly identifies the handling of contributions #1–#7 as the reason for updating the contributor documentation.
+
+The updated guidelines clarify:
+
+- How upstream PRs are incorporated into releases.
+- Contributor recognition in the changelog.
+- Regression testing requirements.
+- Alignment between documented checks and CI.
+- Debian-compatible Python development environments.
+- Reproducible bug-report requirements.
+
+[Updated CONTRIBUTING.md](https://github.com/fidpa/linux-dual-wan-failover/blob/v0.15.5/CONTRIBUTING.md)
+
+This collaboration combined practical hardware testing, upstream engineering, regression analysis and developer experience improvements.
 
 </details>
 
+**Validation scope:** Physical failover and reboot recovery were observed on earlier versions. v0.15.3 passed a simulated WAN-loss and automatic recovery cycle. DHCP renewal was not forced locally, and v0.15.4 has not yet been locally regression-tested. Follow-up upstream fixes and contributor documentation were implemented by the maintainer.
+
+**Impact:** Published improvements to network failover reliability, deployment diagnostics and contributor onboarding, supported by documented real-world validation.
+
+[**Explore all four adopted upstream PRs**](https://github.com/fidpa/linux-dual-wan-failover/pulls?q=is%3Apr+author%3AChristophKomenda)
+
+</details>
+
+
+### GitHub Traffic — Home Assistant Integration Prototype
+
+**Status:** Local custom integration validated · Core prototype published for discussion
+
+Repository traffic monitoring through GitHub APIs and Home Assistant.
+
+<details>
+<summary>Project details, authorization research and validation scope</summary>
+
+**Open Source · Python · GitHub REST API · Home Assistant · OAuth · pytest · API Design**
+
+Investigated extending Home Assistant's GitHub integration with repository traffic metrics.
+
+- Repository views and unique views.
+- Repository clones and unique clones.
+- Authorization and least-privilege token analysis.
+- Repository-restricted fine-grained personal access token validation.
+- Four working sensors in a separate local custom integration.
+- Core integration prototype with 25 passing focused tests.
+
+The existing OAuth authorization did not provide the required repository traffic permissions. A repository-restricted token with administration read permission successfully accessed the traffic endpoints.
+
+**Validation scope:** The custom integration was validated locally. The Core prototype is a public development branch, not an accepted or submitted Home Assistant Core PR. Maintainer feedback, authorization design and broader runtime validation remain outstanding.
+
+[Core prototype](https://github.com/ChristophKomenda/core/tree/feat/github-repository-traffic) · [Home Assistant feature discussion](https://github.com/home-assistant/feature-requests/discussions/1335#discussioncomment-19980678)
+
+</details>
 
 ## Background
 
@@ -1115,6 +1246,25 @@ I apply the same user-centered approach to technical products and developer expe
 - [React frontend capstone](https://github.com/ChristophKomenda/final_project) — component-based React project
 - [Christoph Komenda Design](https://christophkomenda.de) — portfolio and independent digital design work
 
+
+## Open-source contribution snapshot
+
+*Recorded November 28, 2026 — historical snapshot, not live statistics.*
+
+| Metric | Recorded total |
+| --- | ---: |
+| Public repositories | 26 |
+| Original public repositories | 8 |
+| GitHub calendar contributions | 292 |
+| External pull requests | 39 |
+| Directly merged external PRs | 10 |
+| Additional confirmed upstream adoptions | 4 |
+| Resolved upstream bug reports | 3 |
+| Open external PRs | 18 |
+
+The four manually adopted PRs are counted separately from GitHub merges. Their original commits were not merged; their changes were incorporated into upstream releases.
+
+[External pull requests](https://github.com/pulls?q=is%3Apr+author%3AChristophKomenda+-user%3AChristophKomenda)
 
 ## Additional evidence and history
 
