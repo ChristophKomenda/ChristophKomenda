@@ -10,6 +10,11 @@ Open to UX/UI, frontend, e-commerce and digital product opportunities, selected 
 
 ## Verified milestones
 
+- **[python-pironman v0.2.0](https://pypi.org/project/python-pironman/)** — independently developed and published asynchronous Python SDK for SunFounder Pironman hardware.
+- **[Pironman Home Assistant v1.6.1](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.6.1)** — migration to the standalone Python SDK, establishing an architectural foundation for a potential Home Assistant Core integration.
+- **[Infrastructure HA Monitor v1.2.0](https://github.com/ChristophKomenda/infrastructure-ha-monitor/pull/6)** — hierarchical MQTT device organization and configurable sensor detail levels.
+- **[Bitcoin Core lifecycle management](https://github.com/ChristophKomenda/bitcoin-pi-node/pull/8)** — merged guarded Home Assistant MQTT start/stop control.
+
 - **[HACS default repository acceptance](https://github.com/hacs/default/pull/12242)** — independently developed Pironman Home Assistant integration.
 - **[SunFounder community listing](https://github.com/sunfounder/home-assistant-addon#community-add-ons)** — community-maintained IR add-on listed in manufacturer documentation; not manufacturer-maintained.
 - **[24 read-only Weishaupt sensors merged upstream](https://github.com/kraiz/hassio-weishaupt/pulls?q=is%3Apr+author%3AChristophKomenda)** — three merged protocol and monitoring contributions.
@@ -28,6 +33,7 @@ Open to UX/UI, frontend, e-commerce and digital product opportunities, selected 
 
 ## Featured projects
 
+- [python-pironman](https://github.com/ChristophKomenda/python-pironman) — standalone asynchronous hardware SDK, public PyPI package and reusable integration architecture.
 - [DNATest.ch](#dnatestch--uxui--e-commerce-relaunch) — e-commerce UX, technical SEO and conversion-oriented design.
 - [Pironman 5 / 5 Max](#pironman-5--5-max--home-assistant-integration) — HACS integration and hardware usability.
 - [Infrastructure HA Monitor](#infrastructure-ha-monitor--distributed-infrastructure-observability) — distributed observability and operational diagnostics.
@@ -102,7 +108,7 @@ Built and optimized a regional firewood supplier's digital presence to make prod
 
 ### Pironman 5 / 5 Max — Home Assistant Integration
 
-**Status:** HACS accepted · hardware validated; optional IR experimental
+**Status:** HACS accepted · v1.6.1 · standalone Python SDK · optional IR experimental
 
 Local Raspberry Pi hardware monitoring and control, with HACS discovery and documented compatibility.
 
@@ -125,7 +131,37 @@ Built with **Home Assistant Container (Docker)** in mind, the integration bridge
 | **Official HACS acceptance** | Reviewed, approved and merged into the HACS default repository, enabling direct discovery, installation and updates. |
 | **SunFounder documentation listing** | The community-maintained Pironman 5 Max IR receiver add-on is now listed in SunFounder's official Home Assistant add-on repository following the merge of [PR #27](https://github.com/sunfounder/home-assistant-addon/pull/27) on November 24, 2026. |
 
-**Recent milestone: v1.5.0 — experimental native IR / HAIR receiver support**
+**Latest milestone: [v1.6.1](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.6.1) — Standalone Python SDK**
+
+The integration now uses the independently maintained `python-pironman` package, separating asynchronous hardware communication from Home Assistant-specific integration logic.
+
+| Component | Responsibility |
+| --- | --- |
+| [python-pironman](https://github.com/ChristophKomenda/python-pironman) | Standalone asynchronous hardware API client |
+| [PyPI distribution](https://pypi.org/project/python-pironman/) | Public Python package installation and versioning |
+| [HACS integration](https://github.com/ChristophKomenda/pironman5-homeassistant-container) | Home Assistant entities, configuration and hardware interaction |
+| Home Assistant Core | Potential future integration; not yet accepted |
+
+The SDK provides:
+
+- Four asynchronous hardware read endpoints.
+- Eleven hardware write endpoints for fan, RGB and OLED controls.
+- Typed device metadata and capability detection.
+- Optional vendor-provided persistent device identity.
+- Structured HTTP and transport error handling.
+- Input validation and externally managed aiohttp sessions.
+- Automated tests, strict type checking and package build validation.
+- Public PyPI distribution and trusted publishing infrastructure.
+
+Read-only regression testing was performed on two physical devices. Physical write validation of the standalone SDK remains pending.
+
+Home Assistant Container 2026.11.1 is the validated production environment and the declared minimum version for HACS v1.6.1. Release-specific HAOS validation remains pending.
+
+This architecture represents a concrete engineering step toward a potential official Home Assistant Core integration. It does not imply Core acceptance or manufacturer endorsement.
+
+[SDK repository](https://github.com/ChristophKomenda/python-pironman) · [PyPI](https://pypi.org/project/python-pironman/) · [SDK migration PR](https://github.com/ChristophKomenda/pironman5-homeassistant-container/pull/20) · [Compatibility PR](https://github.com/ChristophKomenda/pironman5-homeassistant-container/pull/22)
+
+**Previous milestone: v1.5.0 — experimental native IR / HAIR receiver support**
 
 The integration now includes an optional native Home Assistant infrared receiver for the **Pironman 5 Max**, connected via a separately installed Linux/LIRC host bridge.
 
@@ -172,7 +208,7 @@ A complementary, community-maintained IR receiver add-on extends the infrared fu
 
 ### Infrastructure HA Monitor — Distributed Infrastructure Observability
 
-**Status:** Released v1.1.0 · two-host foundation · WAN monitoring validated
+**Status:** v1.2.0 release preparation merged · hierarchical MQTT devices · WAN monitoring validated
 
 Distributed infrastructure monitoring, incident correlation and dual-WAN diagnostics; 112 passing tests at v1.1.0.
 
@@ -246,6 +282,20 @@ Native HAOS runtime validation remains pending.
 [Detailed network resilience validation](https://github.com/ChristophKomenda/infrastructure-ha-monitor/blob/main/docs/network-resilience.md)
 
 </details>
+
+**November 29 milestone — Hierarchical MQTT device architecture**
+
+Introduced a more structured Home Assistant device model to improve navigation and reduce sensor clutter.
+
+- Logical grouping of related infrastructure monitoring targets.
+- Node-specific infrastructure parent devices.
+- Combined website and TLS diagnostics.
+- Configurable sensor detail levels.
+- Improved information architecture for infrastructure observability.
+
+This update applies UX and information architecture principles to technical infrastructure monitoring.
+
+[Device hierarchy PR #5](https://github.com/ChristophKomenda/infrastructure-ha-monitor/pull/5) · [v1.2.0 preparation PR #6](https://github.com/ChristophKomenda/infrastructure-ha-monitor/pull/6)
 
 **Future direction:** Optional multi-layer resilience monitoring across gateway, host, application and energy infrastructure. UniFi gateway and backup-power monitoring are planned, not implemented capabilities.
 
@@ -1195,6 +1245,55 @@ The existing OAuth authorization did not provide the required repository traffic
 
 </details>
 
+### Boiler Monitoring for Home Assistant — Thermal & Hydraulic Diagnostics
+
+**Status:** Three open upstream proposals · local regression tests passed
+
+**Python · Home Assistant · Energy Monitoring · Hydraulic Diagnostics · Automated Testing**
+
+Proposed optional extensions to improve the accuracy and diagnostic capabilities of heating system monitoring.
+
+| Contribution | Purpose | Status |
+| --- | --- | --- |
+| [PR #1](https://github.com/sandreialexandru/Boiler-Monitoring-for-Home-Assistant/pull/1) | Direct thermal power measurements | Open |
+| [PR #2](https://github.com/sandreialexandru/Boiler-Monitoring-for-Home-Assistant/pull/2) | Cumulative burner operating hours | Open |
+| [PR #3](https://github.com/sandreialexandru/Boiler-Monitoring-for-Home-Assistant/pull/3) | Volume flow and estimated hydraulic thermal power | Open |
+
+Each proposal records 47 passing regression tests and one skipped test.
+
+All three extensions are optional and designed to preserve existing configurations. Live hardware validation of the proposed patches remains outstanding.
+
+**Impact:** Potentially more accurate energy measurements and improved heating system diagnostics through existing Home Assistant sensor data.
+
+[Explore upstream project](https://github.com/sandreialexandru/Boiler-Monitoring-for-Home-Assistant)
+
+
+### Bitcoin Core — Guarded Home Assistant Lifecycle Control
+
+**Status:** PR merged · initial hardware validation
+
+**Linux · Python · MQTT 5 · systemd · Docker · Bitcoin Core · Home Assistant**
+
+Extended an independently maintained Bitcoin node deployment with optional manual Home Assistant lifecycle controls.
+
+- Native MQTT start and stop controls.
+- Guarded systemd service management.
+- Actual Docker container state reconciliation.
+- Separate command and telemetry availability.
+- Retained-command protection and reconnect handling.
+- Restricted sudo permissions.
+- Extended shutdown grace period.
+- Automated tests and deployment documentation.
+
+Initial Raspberry Pi 5 validation confirmed clean Bitcoin Core shutdown after extending the shutdown timeout.
+
+Live regression of the revised MQTT 5 controller, broker ACLs and portable installer remains outstanding.
+
+No direct Docker socket exposure to Home Assistant and no automatic WAN-triggered lifecycle changes.
+
+[Explore merged PR #8](https://github.com/ChristophKomenda/bitcoin-pi-node/pull/8)
+
+
 ## Background
 
 My professional background spans **UX/UI design, e-commerce, digital marketing and frontend development**, supported by training in business and IT and continued professional development in UX design, frontend technologies and digital product delivery.
@@ -1218,6 +1317,7 @@ I enjoy working at the intersection of **design, technology and business outcome
 | **Bluetooth & Hardware Integration** | Bluetooth LE, BlueZ, D-Bus, HCI controller identity, Bluetooth proxies, advertisement filtering, PipeWire |
 | **Observability & Performance Engineering** | Communication diagnostics, MQTT lifecycle management, memory and latency benchmarking, bounded caching, regression coverage, hardware validation |
 | **Network & Infrastructure Engineering** | Dual-WAN failover, NetworkManager, DHCP gateway discovery, IPv4 route metrics, systemd EnvironmentFile, Bash, Bats, ShellCheck |
+| **Python SDK & API Engineering** | Async Python libraries, aiohttp, typed API models, capability detection, structured exceptions, PyPI packaging, trusted publishing, wheel and source distributions, Ruff, mypy |
 | **CI/CD & Release Engineering** | GitHub Actions, native multi-architecture Docker builds, versioned upstream imports, SHA-256 integrity checks, reviewable release automation |
 | **Developer Experience & Collaboration** | Technical documentation, installation UX, upstream contributions, maintainer feedback, community-driven development |
 
@@ -1287,3 +1387,5 @@ If you're building a product, improving a digital customer journey or working on
 *Design thoughtfully. Build practically. Improve continuously.*
 
 <!-- engineering-update-2026-11-28 -->
+
+<!-- engineering-update-2026-11-29 -->
