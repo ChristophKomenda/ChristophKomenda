@@ -10,6 +10,9 @@ Open to UX/UI, frontend, e-commerce and digital product opportunities, selected 
 
 ## Verified milestones
 
+- **[Windows2MQTT v0.2.0](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.2.0)** — public MIT-licensed Windows monitoring agent; 57 readings published via MQTT on an HP ZBook, nine modular providers and 15 passing tests.
+- **[Optional infrastructure hardware health providers](https://github.com/ChristophKomenda/infrastructure-ha-monitor/blob/main/docs/hardware-health.md)** — normalized Linux pressure and optional Pironman hardware evidence for rule-based incident correlation.
+
 - **[python-pironman v0.2.0](https://pypi.org/project/python-pironman/)** — independently developed and published asynchronous Python SDK for SunFounder Pironman hardware.
 - **[Pironman Home Assistant v1.6.1](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.6.1)** — migration to the standalone Python SDK, establishing an architectural foundation for a potential Home Assistant Core integration.
 - **[Infrastructure HA Monitor v1.2.0](https://github.com/ChristophKomenda/infrastructure-ha-monitor/pull/6)** — hierarchical MQTT device organization and configurable sensor detail levels.
@@ -33,6 +36,7 @@ Open to UX/UI, frontend, e-commerce and digital product opportunities, selected 
 
 ## Featured projects
 
+- [Windows2MQTT](#windows2mqtt--native-windows-hardware-monitoring) — native Windows telemetry, automatic MQTT Discovery and extensible hardware providers.
 - [python-pironman](https://github.com/ChristophKomenda/python-pironman) — standalone asynchronous hardware SDK, public PyPI package and reusable integration architecture.
 - [DNATest.ch](#dnatestch--uxui--e-commerce-relaunch) — e-commerce UX, technical SEO and conversion-oriented design.
 - [Pironman 5 / 5 Max](#pironman-5--5-max--home-assistant-integration) — HACS integration and hardware usability.
@@ -106,6 +110,81 @@ Built and optimized a regional firewood supplier's digital presence to make prod
 ## Home Assistant and local-first open source
 
 
+### Windows2MQTT — Native Windows Hardware Monitoring
+
+**Status:** Public release v0.2.0 · MIT · real Windows and MQTT validation
+
+Read-only Windows hardware telemetry for Home Assistant via MQTT Discovery, without installing additional kernel drivers.
+
+[Explore Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) · [Release v0.2.0](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.2.0)
+
+<details>
+<summary>Project details, evidence and validation scope</summary>
+
+**Open Source · Python · Windows · PowerShell · WMI / CIM · ACPI · MQTT · Home Assistant · pytest · GitHub Actions**
+
+Designed and developed a modular monitoring agent to bridge native Windows hardware diagnostics and local smart-home observability.
+
+Generic providers operate independently of optional vendor interfaces. Unsupported hardware and unavailable providers do not prevent the entire agent from operating.
+
+**Architecture**
+
+| Provider | Responsibility |
+| --- | --- |
+| System | CPU, memory, uptime, volumes and aggregate battery state |
+| HP BIOS | Native firmware temperatures, fan speeds and sensor status |
+| ACPI | Firmware thermal zones |
+| NVIDIA | GPU temperature, utilization, VRAM and power |
+| Storage | Physical disk health, temperature and wear |
+| Battery | Capacity and charge cycles |
+| Diagnostics | Administrator status, Windows version and last boot |
+| Network | Interface availability and link speed |
+| Graphics | Vendor-independent graphics adapter and driver inventory |
+
+**Engineering highlights**
+
+- Local-first, read-only hardware telemetry.
+- Native Home Assistant MQTT Discovery without a custom HA integration.
+- Stable device and entity identifiers.
+- Optional TLS and MQTT availability handling.
+- Windows single-instance protection.
+- Permission-aware hardware diagnostics.
+- Backward-compatible provider configuration migration.
+- Virtual network interface filtering.
+- Windows Task Scheduler deployment.
+- Extensible provider entry points.
+- Rotating diagnostic logs.
+- Python wheel and source distribution packaging.
+
+**Real-world validation — November 29, 2026**
+
+| Validation | Recorded outcome |
+| --- | --- |
+| Hardware | HP ZBook Power G9 Mobile Workstation |
+| CPU | Intel Core i7-12700H |
+| Graphics | Intel Iris Xe and NVIDIA T600 |
+| Initial HA integration | 46 readings confirmed in the device overview |
+| Final MQTT publication | 57 readings after virtual interface filtering |
+| Hardware providers | Nine operational providers |
+| Unit tests | 15 passing tests |
+| CI | Eight successful checks |
+| Python versions | 3.10 and 3.13 |
+| CI platforms | Windows and Ubuntu |
+| Background deployment | Scheduled task registered; repeated MQTT publications observed |
+| Distribution | Public GitHub release with wheel and source distribution |
+| License | MIT |
+
+**Validation scope:** Physical hardware validation currently covers one HP ZBook. Dedicated AMD and Intel GPU telemetry and additional OEM providers are not implemented. Firmware measurements may differ between sources. Some ACPI and storage readings require elevated permissions.
+
+Ubuntu CI validates portable program logic rather than Windows hardware. A fresh Windows logon test remains outstanding. Background deployment uses Task Scheduler rather than a native Windows service. PyPI publication is not yet confirmed.
+
+**Impact:** Makes native Windows workstation diagnostics accessible in local monitoring workflows and establishes a reusable, hardware-independent provider architecture.
+
+[Repository](https://github.com/ChristophKomenda/windows2mqtt) · [Public release](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.2.0) · [Merged feature PR](https://github.com/ChristophKomenda/windows2mqtt/pull/1)
+
+</details>
+
+
 ### Pironman 5 / 5 Max — Home Assistant Integration
 
 **Status:** HACS accepted · v1.6.1 · standalone Python SDK · optional IR experimental
@@ -153,7 +232,17 @@ The SDK provides:
 - Automated tests, strict type checking and package build validation.
 - Public PyPI distribution and trusted publishing infrastructure.
 
-Read-only regression testing was performed on two physical devices. Physical write validation of the standalone SDK remains pending.
+Read and write validation was performed on two physical Pironman 5 Max devices.
+
+The SDK repository records:
+
+- All 15 implemented REST endpoints exercised.
+- 126 passing automated tests.
+- 100% statement coverage.
+- 20 changed settings successfully restored.
+- Fan mode validation using same-value writes.
+
+These results establish a stronger engineering foundation for the SDK migration. They do not establish exhaustive hardware or branch coverage.
 
 Home Assistant Container 2026.11.1 is the validated production environment and the declared minimum version for HACS v1.6.1. Release-specific HAOS validation remains pending.
 
@@ -296,6 +385,25 @@ Introduced a more structured Home Assistant device model to improve navigation a
 This update applies UX and information architecture principles to technical infrastructure monitoring.
 
 [Device hierarchy PR #5](https://github.com/ChristophKomenda/infrastructure-ha-monitor/pull/5) · [v1.2.0 preparation PR #6](https://github.com/ChristophKomenda/infrastructure-ha-monitor/pull/6)
+
+**Additional milestone — Optional hardware health providers**
+
+Extended infrastructure observability with generic Linux and optional Pironman hardware health providers.
+
+- CPU, memory and I/O pressure stall information.
+- Swap usage diagnostics.
+- Current firmware warning evidence.
+- Normalized hardware health measurements.
+- Optional standalone Pironman SDK integration.
+- Supplemental rule-based incident correlation.
+- Backward-compatible configuration.
+- Unsupported readings remain unknown rather than being reported as zero.
+
+Provider failures do not mark the monitored host offline. Hardware health signals provide diagnostic evidence rather than proof of root cause.
+
+**Validation scope:** The feature is disabled by default. Live hardware and MQTT validation remain outstanding in the published project documentation.
+
+[Hardware health architecture and limitations](https://github.com/ChristophKomenda/infrastructure-ha-monitor/blob/main/docs/hardware-health.md)
 
 **Future direction:** Optional multi-layer resilience monitoring across gateway, host, application and energy infrastructure. UniFi gateway and backup-power monitoring are planned, not implemented capabilities.
 
@@ -476,6 +584,25 @@ Built a lightweight deployment for a **pruned, validating Bitcoin Core node** on
 
 </details>
 
+
+## Local-first monitoring ecosystem
+
+My independently maintained monitoring projects address complementary layers of local infrastructure:
+
+| Project | Monitoring domain |
+| --- | --- |
+| [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | Windows workstations and native hardware telemetry |
+| [python-pironman](https://github.com/ChristophKomenda/python-pironman) | Reusable asynchronous hardware API client |
+| [Pironman Home Assistant](https://github.com/ChristophKomenda/pironman5-homeassistant-container) | Raspberry Pi hardware monitoring and control |
+| [Powerline2MQTT](https://github.com/ChristophKomenda/powerline2mqtt) | Local Powerline network diagnostics |
+| [Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor) | Distributed infrastructure observability and incident correlation |
+| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Self-hosted Bitcoin Core deployment and lifecycle management |
+
+These projects share local-first design principles, documented validation, reusable architectures and practical deployment experience.
+
+Home Assistant is the primary integration platform. MQTT-based components also provide a foundation for interoperability with other MQTT-compatible systems, although compatibility with alternative platforms requires separate validation.
+
+Together, the projects demonstrate how UX principles, software architecture, hardware diagnostics and operational engineering can improve the usability of complex technical systems.
 
 ## Upstream contributions and hardware engineering
 
@@ -1318,6 +1445,7 @@ I enjoy working at the intersection of **design, technology and business outcome
 | **Observability & Performance Engineering** | Communication diagnostics, MQTT lifecycle management, memory and latency benchmarking, bounded caching, regression coverage, hardware validation |
 | **Network & Infrastructure Engineering** | Dual-WAN failover, NetworkManager, DHCP gateway discovery, IPv4 route metrics, systemd EnvironmentFile, Bash, Bats, ShellCheck |
 | **Python SDK & API Engineering** | Async Python libraries, aiohttp, typed API models, capability detection, structured exceptions, PyPI packaging, trusted publishing, wheel and source distributions, Ruff, mypy |
+| **Windows Hardware & Automation** | PowerShell, WMI / CIM, ACPI, OEM firmware sensors, NVIDIA telemetry, psutil, Windows Task Scheduler, MQTT Discovery, permission-aware diagnostics |
 | **CI/CD & Release Engineering** | GitHub Actions, native multi-architecture Docker builds, versioned upstream imports, SHA-256 integrity checks, reviewable release automation |
 | **Developer Experience & Collaboration** | Technical documentation, installation UX, upstream contributions, maintainer feedback, community-driven development |
 
@@ -1389,3 +1517,5 @@ If you're building a product, improving a digital customer journey or working on
 <!-- engineering-update-2026-11-28 -->
 
 <!-- engineering-update-2026-11-29 -->
+
+<!-- engineering-update-2026-11-30 -->
