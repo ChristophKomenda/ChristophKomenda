@@ -10,11 +10,22 @@ Open to UX/UI, frontend, e-commerce and digital product opportunities, selected 
 
 ## Verified milestones
 
-- **[Windows2MQTT v0.2.0](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.2.0)** — public MIT-licensed Windows monitoring agent; 57 readings published via MQTT on an HP ZBook, nine modular providers and 15 passing tests.
-- **[Optional infrastructure hardware health providers](https://github.com/ChristophKomenda/infrastructure-ha-monitor/blob/main/docs/hardware-health.md)** — normalized Linux pressure and optional Pironman hardware evidence for rule-based incident correlation.
+- **[SunFounder upstream diagnostics](https://github.com/sunfounder/sf_rpi_status/pull/2)** — two merged upstream contributions covering memory, swap, system metrics, Linux PSI and Raspberry Pi firmware health ([PR #3](https://github.com/sunfounder/sf_rpi_status/pull/3)). REST API exposure remains [under review](https://github.com/sunfounder/pm_auto/pull/31).
+
+- **[Pironman v1.8.0-beta.1](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.8.0-beta.1)** — 38 optional diagnostic entities. Experimental pre-release; upstream API availability and full runtime validation pending.
+
+- **[Powerline2MQTT v0.2.1](https://github.com/ChristophKomenda/powerline2mqtt/releases/tag/v0.2.1)** — stable Home Assistant companion integration with MQTT freshness watchdog and UI configuration. [HACS default submission](https://github.com/hacs/default/pull/15285) remains open.
+
+- **[IPv6 and dual-stack diagnostics](https://github.com/fidpa/linux-dual-wan-failover/pull/9)** — open upstream proposal based on observations on two physical Raspberry Pi deployments.
+
+- **[Bitcoin Core clean-stop handling](https://github.com/ChristophKomenda/bitcoin-pi-node/pull/9)** — merged MQTT lifecycle reliability improvements with seven additional regression tests.
+
+
+- **[Windows2MQTT v0.2.1](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.2.1)** — silent background telemetry, 57 readings, nine hardware providers and 17 passing tests.
+- **[Infrastructure HA Monitor v1.3.0](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.3.0)** — optional Linux and Pironman hardware health providers, cross-host incident correlation and 132 passing tests.
 
 - **[python-pironman v0.2.0](https://pypi.org/project/python-pironman/)** — independently developed and published asynchronous Python SDK for SunFounder Pironman hardware.
-- **[Pironman Home Assistant v1.6.1](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.6.1)** — migration to the standalone Python SDK, establishing an architectural foundation for a potential Home Assistant Core integration.
+- **[Pironman Home Assistant v1.7.0](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.7.0)** — extended CPU and memory telemetry, 18/18 new live readings across two physical devices and 106 passing tests.
 - **[Infrastructure HA Monitor v1.2.0](https://github.com/ChristophKomenda/infrastructure-ha-monitor/pull/6)** — hierarchical MQTT device organization and configurable sensor detail levels.
 - **[Bitcoin Core lifecycle management](https://github.com/ChristophKomenda/bitcoin-pi-node/pull/8)** — merged guarded Home Assistant MQTT start/stop control.
 
@@ -35,6 +46,8 @@ Open to UX/UI, frontend, e-commerce and digital product opportunities, selected 
 - **Developers & maintainers:** [Home Assistant projects](#home-assistant-and-local-first-open-source) · [Upstream contributions](#upstream-contributions-and-hardware-engineering) · [All repositories](https://github.com/ChristophKomenda?tab=repositories)
 
 ## Featured projects
+
+- [Powerline2MQTT](#powerline2mqtt--local-powerline-network-monitoring) — local network diagnostics and native Home Assistant companion watchdog.
 
 - [Windows2MQTT](#windows2mqtt--native-windows-hardware-monitoring) — native Windows telemetry, automatic MQTT Discovery and extensible hardware providers.
 - [python-pironman](https://github.com/ChristophKomenda/python-pironman) — standalone asynchronous hardware SDK, public PyPI package and reusable integration architecture.
@@ -112,7 +125,9 @@ Built and optimized a regional firewood supplier's digital presence to make prod
 
 ### Windows2MQTT — Native Windows Hardware Monitoring
 
-**Status:** Public release v0.2.0 · MIT · real Windows and MQTT validation
+**Status:** Public release v0.2.1 · MIT · real Windows and MQTT validation
+
+Maintenance release v0.2.1 adds silent PowerShell and NVIDIA-SMI execution, with 17 passing tests. Extended visual observation and fresh-logon validation remain pending.
 
 Read-only Windows hardware telemetry for Home Assistant via MQTT Discovery, without installing additional kernel drivers.
 
@@ -187,7 +202,9 @@ Ubuntu CI validates portable program logic rather than Windows hardware. A fresh
 
 ### Pironman 5 / 5 Max — Home Assistant Integration
 
-**Status:** HACS accepted · v1.6.1 · standalone Python SDK · optional IR experimental
+**Status:** HACS accepted · stable v1.7.0 · v1.8.0-beta.1 available · standalone Python SDK
+
+Stable v1.7.0 adds CPU and memory diagnostics, validated on two physical devices. The experimental beta adds 38 optional system and hardware-health entities.
 
 Local Raspberry Pi hardware monitoring and control, with HACS discovery and documented compatibility.
 
@@ -210,7 +227,7 @@ Built with **Home Assistant Container (Docker)** in mind, the integration bridge
 | **Official HACS acceptance** | Reviewed, approved and merged into the HACS default repository, enabling direct discovery, installation and updates. |
 | **SunFounder documentation listing** | The community-maintained Pironman 5 Max IR receiver add-on is now listed in SunFounder's official Home Assistant add-on repository following the merge of [PR #27](https://github.com/sunfounder/home-assistant-addon/pull/27) on November 24, 2026. |
 
-**Latest milestone: [v1.6.1](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.6.1) — Standalone Python SDK**
+**SDK migration milestone: [v1.6.1](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.6.1) — Standalone Python SDK**
 
 The integration now uses the independently maintained `python-pironman` package, separating asynchronous hardware communication from Home Assistant-specific integration logic.
 
@@ -297,9 +314,11 @@ A complementary, community-maintained IR receiver add-on extends the infrared fu
 
 ### Infrastructure HA Monitor — Distributed Infrastructure Observability
 
-**Status:** v1.2.0 release preparation merged · hierarchical MQTT devices · WAN monitoring validated
+**Status:** Released v1.3.0 · hierarchical MQTT devices · experimental hardware health providers
 
-Distributed infrastructure monitoring, incident correlation and dual-WAN diagnostics; 112 passing tests at v1.1.0.
+Version 1.3.0 adds optional Linux and Pironman resource diagnostics with 132 passing tests. Long-term production correlation validation remains pending.
+
+Distributed infrastructure monitoring, incident correlation and dual-WAN diagnostics; 132 passing tests at v1.3.0.
 
 [Explore Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor)
 
@@ -467,7 +486,9 @@ Designed and implemented an independent, source-based Home Assistant OS app cata
 
 ### Powerline2MQTT — Local Powerline Network Monitoring
 
-**Status:** Prerelease · hardware validated on ARM64
+**Status:** Stable companion v0.2.1 · hardware validated on ARM64 · HACS default listing pending
+
+The companion provides UI configuration and an MQTT freshness watchdog. Timeout and recovery were validated. Collector and experimental HAOS app versions remain separate.
 
 Read-only Powerline adapter monitoring through local Ethernet and MQTT discovery.
 
@@ -708,7 +729,11 @@ Three contributions have been reviewed and merged into the upstream [kraiz/hassi
 
 ### SunFounder — Upstream Contributions
 
-**Status:** Merged documentation listing · API proposal recorded separately
+**Status:** Merged documentation listing and two system diagnostics contributions · REST API proposal open
+
+- [sf_rpi_status #2](https://github.com/sunfounder/sf_rpi_status/pull/2) — merged.
+- [sf_rpi_status #3](https://github.com/sunfounder/sf_rpi_status/pull/3) — merged.
+- [pm_auto #31](https://github.com/sunfounder/pm_auto/pull/31) — open.
 
 Manufacturer community listing and proposed persistent hardware identity.
 
@@ -1218,7 +1243,9 @@ Investigated a limitation in Inkcut's serial transport while bringing a legacy R
 
 ### Linux Dual WAN Failover — Network Reliability & Infrastructure Engineering
 
-**Status:** Four upstream PRs adopted into releases · three bug reports resolved
+**Status:** Four earlier upstream PRs adopted into releases · three bug reports resolved · new dual-stack proposal open
+
+November 30 follow-up: [modem management documentation](https://github.com/fidpa/linux-dual-wan-failover/pull/8) closed without direct merge; adoption not verified. [IPv6 diagnostics](https://github.com/fidpa/linux-dual-wan-failover/pull/9) remains open.
 
 Network resilience, systemd compatibility and NetworkManager gateway discovery for Linux-based dual-WAN deployments.
 
@@ -1397,7 +1424,9 @@ All three extensions are optional and designed to preserve existing configuratio
 
 ### Bitcoin Core — Guarded Home Assistant Lifecycle Control
 
-**Status:** PR merged · initial hardware validation
+**Status:** Lifecycle control and clean-stop handling merged · initial hardware validation
+
+[PR #9](https://github.com/ChristophKomenda/bitcoin-pi-node/pull/9) handles cleanly stopped containers gracefully while preserving genuine failure reporting.
 
 **Linux · Python · MQTT 5 · systemd · Docker · Bitcoin Core · Home Assistant**
 
@@ -1443,7 +1472,7 @@ I enjoy working at the intersection of **design, technology and business outcome
 | **Infrastructure & Open Source** | Linux, Docker, Raspberry Pi, Home Assistant, MQTT, TLS / PKI, Mosquitto, Ethernet / HomePlug, RFC2217, HPGL, REST APIs, Nginx, Cloudflare |
 | **Bluetooth & Hardware Integration** | Bluetooth LE, BlueZ, D-Bus, HCI controller identity, Bluetooth proxies, advertisement filtering, PipeWire |
 | **Observability & Performance Engineering** | Communication diagnostics, MQTT lifecycle management, memory and latency benchmarking, bounded caching, regression coverage, hardware validation |
-| **Network & Infrastructure Engineering** | Dual-WAN failover, NetworkManager, DHCP gateway discovery, IPv4 route metrics, systemd EnvironmentFile, Bash, Bats, ShellCheck |
+| **Network & Infrastructure Engineering** | Dual-WAN failover, NetworkManager, DHCP gateway discovery, IPv4 route metrics, IPv6 and dual-stack diagnostics, systemd EnvironmentFile, Bash, Bats, ShellCheck |
 | **Python SDK & API Engineering** | Async Python libraries, aiohttp, typed API models, capability detection, structured exceptions, PyPI packaging, trusted publishing, wheel and source distributions, Ruff, mypy |
 | **Windows Hardware & Automation** | PowerShell, WMI / CIM, ACPI, OEM firmware sensors, NVIDIA telemetry, psutil, Windows Task Scheduler, MQTT Discovery, permission-aware diagnostics |
 | **CI/CD & Release Engineering** | GitHub Actions, native multi-architecture Docker builds, versioned upstream imports, SHA-256 integrity checks, reviewable release automation |
@@ -1519,3 +1548,5 @@ If you're building a product, improving a digital customer journey or working on
 <!-- engineering-update-2026-11-29 -->
 
 <!-- engineering-update-2026-11-30 -->
+
+<!-- engineering-release-update-2026-11-30 -->
