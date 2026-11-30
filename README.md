@@ -1550,3 +1550,18 @@ If you're building a product, improving a digital customer journey or working on
 <!-- engineering-update-2026-11-30 -->
 
 <!-- engineering-release-update-2026-11-30 -->
+
+<!-- github-sponsors:begin -->
+
+## Support open-source development
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ChristophKomenda)
+
+Support my independent open-source development, hardware compatibility testing, Home Assistant integrations, documentation and long-term maintenance.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/ChristophKomenda)
+
+Sponsorship is voluntary and helps support sustainable,
+local-first open-source development.
+
+<!-- github-sponsors:end -->
