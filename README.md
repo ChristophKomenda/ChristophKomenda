@@ -4,13 +4,18 @@
 
 Digital Products · E-Commerce · Frontend · Open Source Engineering
 
+## Design for people. Build for reliability. Improve with evidence.
+
 I make complex digital products easier to understand,
 use and maintain.
 
-My work connects UX/UI design, behavior-informed customer
-journeys, frontend development and reliable software
-engineering — from e-commerce experiences to local-first
-IoT and developer tools.
+My work connects user-centered design, behavior-informed customer
+journeys, frontend development and reliable software engineering —
+from e-commerce experiences to local-first IoT and developer tools.
+
+- **Design for people:** reduce friction and make complex interactions intuitive.
+- **Build for reliability:** turn product ideas into maintainable, tested software.
+- **Improve with evidence:** validate decisions through real-world feedback and measurable outcomes.
 
 **Open to UX/UI, digital product, frontend and e-commerce
 opportunities, selected freelance projects and open-source
@@ -35,16 +40,20 @@ collaboration.**
 | Milestone | Evidence |
 | --- | --- |
 | **HACS acceptance** | [Official default repository inclusion](https://github.com/hacs/default/pull/12242) |
-| **Published Python SDK** | [python-pironman on PyPI](https://pypi.org/project/python-pironman/) |
-| **Automated regression testing** | [290 integration tests and 96 subtests](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.9.4); [334 SDK and toolkit tests recorded for v0.4.0](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.4.0) |
-| **Automated quality assurance** | [Integration CI](https://github.com/ChristophKomenda/pironman5-homeassistant-container/actions) and [SDK CI](https://github.com/ChristophKomenda/python-pironman/actions): coverage reports, dependency audits, documentation and package validation |
-| **Physical validation** | Two Pironman 5 Max devices, 138/138 registry entities preserved |
-| **Native Core candidate** | 25 local tests; 100% line and branch coverage in the recorded candidate |
+| **Published Python SDK** | [python-pironman v0.5.0 on PyPI](https://pypi.org/project/python-pironman/0.5.0/) |
+| **Automated regression testing** | [293 integration tests and 96 subtests](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.10.0) |
+| **Automated quality assurance** | [Release PR #41](https://github.com/ChristophKomenda/pironman5-homeassistant-container/pull/41): 21 successful CI checks |
+| **Physical validation** | Two Pironman 5 Max devices, 26 successful read-only API conformance checks |
+| **Registry compatibility** | 138/138 entities and 3/3 devices preserved in isolated validation |
+| **Native Home Assistant Core** | [Official integration PR #196000](https://github.com/home-assistant/core/pull/196000), submitted and open for review |
+| **Product experience** | [Behavior-informed onboarding and documentation](https://github.com/ChristophKomenda/pironman5-homeassistant-container) |
 | **Upstream collaboration** | [SunFounder](https://github.com/sunfounder/sf_rpi_status/pull/2), [Linux Dual WAN Failover](https://github.com/fidpa/linux-dual-wan-failover/pull/9), [Weishaupt](https://github.com/kraiz/hassio-weishaupt/pulls?q=is%3Apr+author%3AChristophKomenda) |
 
-The native Home Assistant Core candidate is prepared
-in a personal fork.
-It has not been submitted or accepted.
+The native Home Assistant Core integration has been submitted
+for official review. It has not been merged or accepted.
+
+Release validation is scoped to the documented test environments.
+Isolated hardware validation is not a production deployment.
 
 ## Explore my work
 
@@ -72,18 +81,35 @@ navigate and complete.
 
 ## Pironman ecosystem
 
-**Flagship open-source project**
+### Flagship open-source product
 
-Making SunFounder Raspberry Pi hardware easier to monitor, control,
-integrate and maintain through local-first software.
+> Stay informed. Stay in control. Stay local.
+
+Making SunFounder Raspberry Pi hardware easier to monitor,
+control, integrate and maintain through local-first software.
+
+This project brings together product strategy, UX design,
+behavior-informed onboarding, reusable software architecture
+and evidence-based quality engineering.
+
+| User need | Product response |
+| --- | --- |
+| Understand hardware health | Native monitoring and diagnostic entities |
+| Maintain control | Local hardware controls and automations |
+| Get started easily | HACS distribution and guided onboarding |
+| Update with confidence | Registry validation and documented release evidence |
+| Extend and integrate | Reusable Python SDK and API conformance toolkit |
+
+[Explore the product](https://github.com/ChristophKomenda/pironman5-homeassistant-container)
+· [Latest release](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.10.0)
 
 ### From hardware integration to a reusable software ecosystem
 
 ```mermaid
 flowchart TD
     API["SunFounder REST API"] --> SDK["python-pironman SDK"]
-    SDK --> HACS["HACS integration"]
-    SDK --> CORE["Home Assistant Core candidate"]
+    SDK --> HACS["HACS integration v1.10.0"]
+    SDK --> CORE["Native Core PR #196000"]
     SDK --> QA["API conformance toolkit"]
     QA -. "Compatibility evidence" .-> HACS
     QA -. "Compatibility evidence" .-> CORE
@@ -91,57 +117,78 @@ flowchart TD
 
 | Component | Purpose | Status |
 | --- | --- | --- |
-| [Pironman Home Assistant](https://github.com/ChristophKomenda/pironman5-homeassistant-container) | Hardware monitoring and control | [v1.9.4](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.9.4) |
-| [python-pironman](https://github.com/ChristophKomenda/python-pironman) | Asynchronous Python API client | [v0.4.1](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.4.1) |
+| [Pironman Home Assistant](https://github.com/ChristophKomenda/pironman5-homeassistant-container) | Hardware monitoring and control | [v1.10.0](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.10.0) |
+| [python-pironman](https://github.com/ChristophKomenda/python-pironman) | Asynchronous Python API client | [v0.5.0](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.5.0) |
 | [API conformance toolkit](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.4.0) | API validation, compatibility comparison and regression detection | Released |
 | [IR receiver add-on](https://github.com/ChristophKomenda/home-assistant-addon) | Community-maintained infrared interoperability | Experimental |
-| [Home Assistant Core candidate](https://github.com/ChristophKomenda/core/tree/feat/pironman-read-only-integration) | Minimal native read-only integration | Prepared in personal fork; not submitted |
+| [Home Assistant Core PR #196000](https://github.com/home-assistant/core/pull/196000) | Minimal native read-only integration | Submitted; open for review |
 
-### Engineering outcomes
+### Product and engineering outcomes
 
 - Published reusable Python SDK with typed device metadata and structured API errors.
-- Automated builds, type checking, regression tests and PyPI Trusted Publishing.
-- Statement and branch coverage reporting, dependency audits,
-  Markdown validation and machine-readable engineering evidence.
+- Shared numeric telemetry validation across the SDK and HACS integration.
+- Automated builds, regression tests and PyPI Trusted Publishing.
+- Coverage reporting, dependency audits and machine-readable engineering evidence.
 - Capability-aware hardware monitoring and local hardware control.
 - Identity-bound device verification during setup, polling and writes.
-- Native Home Assistant tests for registry integrity, malformed telemetry,
-  recovery and multi-device isolation.
+- Native Home Assistant setup, unload, reload and first-refresh regression tests.
 - Read-only API conformance testing and vendor compatibility reporting.
-- Controlled production upgrades, backups and rollback procedures.
+- Isolated baseline and candidate validation using copied registry data.
+- Behavior-informed onboarding, clear installation prompts and first-success feedback.
+- Transparent compatibility boundaries and safe upgrade guidance.
+- Submitted native integration for official Home Assistant Core review.
 
 <details>
 <summary><strong>Validation results and compatibility scope</strong></summary>
+
+### Current release validation
+
+| Validation | Recorded result |
+| --- | ---: |
+| HACS regression tests (v1.10.0) | 293/293 |
+| HACS subtests (v1.10.0) | 96/96 |
+| Release PR #41 CI checks | 21/21 |
+| Physical Pironman 5 Max devices | 2 |
+| Read-only SDK conformance checks | 26/26 |
+| Isolated configuration entries preserved | 2/2 |
+| Isolated registry entities preserved | 138/138 |
+| Isolated registry devices preserved | 3/3 |
+| Observed sensor availability regressions | 0 |
+
+[HACS v1.10.0 validation evidence](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.10.0)
+· [SDK v0.5.0 release](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.5.0)
+
+The integration now uses SDK v0.5.0 and its shared numeric
+measurement contract.
+
+The submitted native Core candidate remains pinned to SDK v0.4.0.
+Its official review process is separate from the HACS release cycle.
+
+### Historical validation
 
 | Validation | Recorded result |
 | --- | ---: |
 | HACS regression tests (v1.9.4) | 290/290 |
 | HACS subtests (v1.9.4) | 96/96 |
 | HACS Python formatting (v1.9.4) | 51/51 files |
-| Python SDK tests | 200/200 |
-| Conformance toolkit tests | 134/134 |
-| SDK statement coverage | 100% |
-| Toolkit statement coverage | 97.07% |
-| Physical SDK conformance checks | 26/26 |
-| Production config entries preserved | 2/2 |
-| Production registry entities preserved | 138/138 |
-| Observed sensor availability regressions | 0 |
-| Local Core candidate tests | 25/25 |
+| SDK v0.4.0 tests | 200/200 |
+| Conformance toolkit v0.4.0 tests | 134/134 |
+| SDK statement coverage (v0.4.0) | 100% |
+| Toolkit statement coverage (v0.4.0) | 97.07% |
+| Recorded local Core candidate tests | 25/25 |
 
-Results refer to the recorded release and candidate validation,
-not exhaustive testing across every supported deployment.
+Historical production validation:
+[HACS v1.9.3](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.9.3).
 
-Physical validation covers two Pironman 5 Max devices on earlier releases.
-Production upgrade validation of v1.9.4 is pending.
-The integration still pins SDK v0.4.0; the standalone
-SDK v0.4.1 is separately released.
-Other hardware variants and release-specific HAOS compatibility
-require further validation.
+### Validation boundaries
 
-The API-reported Ethernet identity is not an immutable or
-authenticated hardware identifier.
-
-The Core candidate has not completed the official review process.
+- v1.10.0 was validated in isolated Home Assistant instances.
+- No production deployment of v1.10.0 was performed.
+- Physical hardware control operations were not revalidated for this release.
+- Additional hardware models still require real-device verification.
+- Coverage statistics describe the recorded test scope.
+- The API-reported Ethernet identity is not an immutable or authenticated hardware identifier.
+- The official Core PR remains open; submission does not imply acceptance.
 
 </details>
 
@@ -195,6 +242,7 @@ regression tests and technical documentation to upstream projects.
 
 | Project | Contribution |
 | --- | --- |
+| [Home Assistant Core](https://github.com/home-assistant/core/pull/196000) | Submitted native read-only Pironman integration; open for review |
 | [SunFounder](https://github.com/sunfounder/sf_rpi_status/pull/2) | Merged system, memory and swap diagnostics |
 | [SunFounder firmware diagnostics](https://github.com/sunfounder/sf_rpi_status/pull/3) | Merged pressure and hardware health diagnostics |
 | [Linux Dual WAN Failover](https://github.com/fidpa/linux-dual-wan-failover/pull/9) | IPv6 and dual-stack diagnostics adopted in v0.16.0 |
@@ -221,17 +269,23 @@ Open proposals do not imply upstream acceptance.
 
 ## How I work
 
-**Understand the problem → design the experience → build → validate → improve.**
+Understand → Design → Build → Validate → Improve
 
-I combine user-centered design with practical implementation
-and evidence-based improvement.
+I connect user-centered design with practical implementation
+and evidence-based product development.
 
-- Make complex tasks easier to understand and complete.
-- Reduce unnecessary installation and interaction friction.
-- Build maintainable solutions with clear responsibilities.
-- Validate changes using automated tests and real-world evidence.
-- Distinguish released, experimental and proposed functionality.
-- Collaborate openly and incorporate feedback.
+| Principle | In practice |
+| --- | --- |
+| Understand the user | Identify needs, context and unnecessary friction |
+| Design for behavior | Make useful actions easy to understand and complete |
+| Build for reliability | Create maintainable solutions with clear responsibilities |
+| Validate with evidence | Combine automated tests and real-world observations |
+| Communicate transparently | Distinguish released, experimental and proposed functionality |
+| Improve continuously | Incorporate feedback and collaborate with maintainers |
+
+The goal is not simply to ship more features.
+It is to make useful products easier to discover, adopt,
+trust and maintain.
 
 ## Let's build something useful
 
@@ -265,4 +319,4 @@ from current releases.
 
 </details>
 
-*Design thoughtfully. Build practically. Improve continuously.*
+*Design for people. Build for reliability. Improve with evidence.*
