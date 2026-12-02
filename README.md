@@ -4,19 +4,29 @@
 
 Digital Products · E-Commerce · Frontend · Open Source Engineering
 
-I design and build user-centered digital products that connect intuitive
-experiences with reliable technology — from e-commerce customer journeys
-to local-first IoT, hardware integrations and developer tools.
+I make complex digital products easier to understand,
+use and maintain.
 
-My background combines UX/UI design, frontend development, technical SEO,
-conversion optimization and maintainable software engineering.
+My work connects UX/UI design, behavior-informed customer
+journeys, frontend development and reliable software
+engineering — from e-commerce experiences to local-first
+IoT and developer tools.
 
-[**Portfolio**](https://christophkomenda.de) ·
-[**View CV (PDF)**](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf) ·
-[**Explore repositories**](https://github.com/ChristophKomenda?tab=repositories)
+**Open to UX/UI, digital product, frontend and e-commerce
+opportunities, selected freelance projects and open-source
+collaboration.**
 
-Open to digital product, UX/UI, frontend and e-commerce opportunities,
-selected freelance projects and open-source collaboration.
+[**Explore my portfolio**](https://christophkomenda.de) ·
+[**View CV (PDF)**](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf)
+
+## Find the work relevant to you
+
+| If you are interested in… | Start here |
+| --- | --- |
+| Hiring or product-team collaboration | [UX & e-commerce](#ux--e-commerce) · [Skills](#skills--technologies) |
+| Local-first software and reusable APIs | [Pironman ecosystem](#pironman-ecosystem) |
+| Infrastructure monitoring and automation | [Infrastructure & IoT](#infrastructure--iot) |
+| Engineering quality and collaboration | [Engineering highlights](#engineering-highlights) · [Upstream contributions](#upstream-contributions) |
 
 ---
 
@@ -26,12 +36,14 @@ selected freelance projects and open-source collaboration.
 | --- | --- |
 | **HACS acceptance** | [Official default repository inclusion](https://github.com/hacs/default/pull/12242) |
 | **Published Python SDK** | [python-pironman on PyPI](https://pypi.org/project/python-pironman/) |
-| **617 automated tests** | [283 integration tests](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.9.3) + [334 SDK and toolkit tests](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.4.0) |
+| **Automated regression testing** | [290 integration tests and 96 subtests](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.9.4); [334 SDK and toolkit tests recorded for v0.4.0](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.4.0) |
+| **Automated quality assurance** | [Integration CI](https://github.com/ChristophKomenda/pironman5-homeassistant-container/actions) and [SDK CI](https://github.com/ChristophKomenda/python-pironman/actions): coverage reports, dependency audits, documentation and package validation |
 | **Physical validation** | Two Pironman 5 Max devices, 138/138 registry entities preserved |
 | **Native Core candidate** | 25 local tests; 100% line and branch coverage in the recorded candidate |
 | **Upstream collaboration** | [SunFounder](https://github.com/sunfounder/sf_rpi_status/pull/2), [Linux Dual WAN Failover](https://github.com/fidpa/linux-dual-wan-failover/pull/9), [Weishaupt](https://github.com/kraiz/hassio-weishaupt/pulls?q=is%3Apr+author%3AChristophKomenda) |
 
-The Home Assistant Core candidate is under development.
+The native Home Assistant Core candidate is prepared
+in a personal fork.
 It has not been submitted or accepted.
 
 ## Explore my work
@@ -79,16 +91,18 @@ flowchart TD
 
 | Component | Purpose | Status |
 | --- | --- | --- |
-| [Pironman Home Assistant](https://github.com/ChristophKomenda/pironman5-homeassistant-container) | Hardware monitoring and control | Stable v1.9.3 |
-| [python-pironman](https://github.com/ChristophKomenda/python-pironman) | Asynchronous Python API client | Stable v0.4.0 |
+| [Pironman Home Assistant](https://github.com/ChristophKomenda/pironman5-homeassistant-container) | Hardware monitoring and control | [v1.9.4](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.9.4) |
+| [python-pironman](https://github.com/ChristophKomenda/python-pironman) | Asynchronous Python API client | [v0.4.1](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.4.1) |
 | [API conformance toolkit](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.4.0) | API validation, compatibility comparison and regression detection | Released |
 | [IR receiver add-on](https://github.com/ChristophKomenda/home-assistant-addon) | Community-maintained infrared interoperability | Experimental |
-| Home Assistant Core | Minimal native read-only integration | Local development |
+| [Home Assistant Core candidate](https://github.com/ChristophKomenda/core/tree/feat/pironman-read-only-integration) | Minimal native read-only integration | Prepared in personal fork; not submitted |
 
 ### Engineering outcomes
 
 - Published reusable Python SDK with typed device metadata and structured API errors.
 - Automated builds, type checking, regression tests and PyPI Trusted Publishing.
+- Statement and branch coverage reporting, dependency audits,
+  Markdown validation and machine-readable engineering evidence.
 - Capability-aware hardware monitoring and local hardware control.
 - Identity-bound device verification during setup, polling and writes.
 - Native Home Assistant tests for registry integrity, malformed telemetry,
@@ -101,7 +115,9 @@ flowchart TD
 
 | Validation | Recorded result |
 | --- | ---: |
-| HACS regression tests | 283/283 |
+| HACS regression tests (v1.9.4) | 290/290 |
+| HACS subtests (v1.9.4) | 96/96 |
+| HACS Python formatting (v1.9.4) | 51/51 files |
 | Python SDK tests | 200/200 |
 | Conformance toolkit tests | 134/134 |
 | SDK statement coverage | 100% |
@@ -115,7 +131,10 @@ flowchart TD
 Results refer to the recorded release and candidate validation,
 not exhaustive testing across every supported deployment.
 
-Physical validation covers two Pironman 5 Max devices.
+Physical validation covers two Pironman 5 Max devices on earlier releases.
+Production upgrade validation of v1.9.4 is pending.
+The integration still pins SDK v0.4.0; the standalone
+SDK v0.4.1 is separately released.
 Other hardware variants and release-specific HAOS compatibility
 require further validation.
 
@@ -192,7 +211,7 @@ Open proposals do not imply upstream acceptance.
 
 | Discipline | Tools and capabilities |
 | --- | --- |
-| **UX & Product Design** | Figma, Adobe CC, information architecture, prototyping, responsive design, user journeys |
+| **UX & Product Design** | Figma, Adobe CC, information architecture, behavior-informed design, prototyping, responsive design, user journeys |
 | **Frontend & E-Commerce** | HTML, CSS, JavaScript, React, WordPress, WooCommerce, Shopify, Salesforce Commerce Cloud |
 | **SEO & Analytics** | Technical SEO, Schema.org, GA4, GTM, Core Web Vitals, CRO |
 | **Software Engineering** | Python, asyncio, aiohttp, REST APIs, typed models, pytest, Ruff, mypy |
