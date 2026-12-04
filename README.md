@@ -2,7 +2,7 @@
 
 **UX/UI Designer & Product Engineer**
 
-Digital Products · Behavior Design · E-Commerce · Frontend · Open Source Engineering
+Digital Products · Behavior Design · E-Commerce · Frontend · Open Source · Secure Software Engineering
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-007ec6)](https://christophkomenda.de)
 [![CV](https://img.shields.io/badge/CV-View_PDF-555555)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf)
@@ -13,11 +13,16 @@ Digital Products · Behavior Design · E-Commerce · Frontend · Open Source Eng
 ## Design for people. Build for reliability. Improve with evidence.
 
 I make complex digital products easier to understand,
-use and maintain.
+use, trust and maintain.
 
 My work connects user-centered design, behavior-informed customer
 journeys, frontend development and reliable software engineering —
-from e-commerce experiences to local-first IoT and developer tools.
+from e-commerce experiences to local-first IoT,
+developer tools and secure software delivery.
+
+I build across the product lifecycle:
+from the first user interaction to typed API contracts,
+physical hardware validation and verifiable release artifacts.
 
 - **Design for people:** reduce friction and make complex interactions intuitive.
 - **Build for reliability:** turn product ideas into maintainable, tested software.
@@ -41,6 +46,8 @@ and open-source collaboration.**
 | Hiring or product-team collaboration | [UX & e-commerce](#ux--e-commerce) · [Skills](#skills--technologies) |
 | Product strategy and behavior design | [Pironman ecosystem](#pironman-ecosystem) · [How I work](#how-i-work) |
 | Reliable software and reusable APIs | [Engineering highlights](#engineering-highlights) |
+| Hardware vendors and API developers | [API conformance](#api-conformance--developer-experience) |
+| Security and software supply chains | [Secure software delivery](#secure-software-delivery) |
 | Infrastructure monitoring and automation | [Infrastructure & IoT](#infrastructure--iot) |
 | Open-source collaboration | [Upstream contributions](#upstream-contributions) |
 
@@ -60,10 +67,15 @@ reusable software and measurable engineering quality.
 | --- | --- |
 | **HACS distribution** | [Official default repository inclusion](https://github.com/hacs/default/pull/12242) |
 | **Published Python SDK** | [python-pironman on PyPI](https://pypi.org/project/python-pironman/) |
-| **SDK engineering quality** | [100% statement and branch coverage in v0.6.0](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.6.0) |
+| **SDK engineering quality** | [100% statement and branch coverage gates passed in v0.8.0](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.8.0) |
+| **Secure software delivery** | [SDK v0.8.0](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.8.0) and [integration v1.13.2](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.13.2) with verified provenance and SBOMs |
+| **Security remediation** | 57 Dependabot alerts reduced to zero at the recorded integration baseline |
+| **Release governance** | 14 required integration quality gates and eight main workflows passed |
+| **Dependency integrity** | 18 hash-verified SDK lockfiles and audited integration dependencies |
+| **API security validation** | Property-based testing, endpoint restrictions and malformed-response regression tests |
 | **HA integration quality** | [99.08% combined coverage and 98.04% branch coverage](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.12.1) |
-| **Project-wide coverage** | 99.01% combined production-code coverage |
-| **Quality gates** | Nine automatically evaluated coverage thresholds |
+| **Project-wide coverage** | 99.01% combined production-code coverage (v1.12.1 baseline) |
+| **Coverage gates** | Nine automatically evaluated coverage thresholds (v1.12.1 baseline) |
 | **Native HA validation** | Eight native Home Assistant validation groups |
 | **Strict typing** | SDK, conformance toolkit and HACS integration |
 | **Engineering transparency** | [Automatically published quality evidence](https://github.com/ChristophKomenda/pironman5-homeassistant-container/blob/coverage-badges/badges/quality-evidence.json) |
@@ -160,6 +172,9 @@ engineering.
 | Reduce uncertainty | Clear compatibility information and actionable errors |
 | Update with confidence | Regression tests and documented release evidence |
 | Extend and integrate | Typed Python SDK and API conformance toolkit |
+| Understand software risks | Documented security and compatibility boundaries |
+| Trust software updates | Verified release artifacts and dependency integrity |
+| Evaluate API compatibility | Reproducible conformance reports and regression evidence |
 
 The goal is not simply to expose hardware measurements.
 
@@ -189,6 +204,127 @@ flowchart TD
 | [IR receiver add-on](https://github.com/ChristophKomenda/home-assistant-addon) | Community infrared interoperability | Experimental |
 | [Home Assistant Core PR #196000](https://github.com/home-assistant/core/pull/196000) | Minimal native read-only integration | Submitted; open for review |
 
+### API conformance & developer experience
+
+**Build. Validate. Secure. Ship with confidence.**
+
+The independent [python-pironman SDK and API conformance toolkit](https://github.com/ChristophKomenda/python-pironman)
+helps developers and hardware vendors build integrations against
+typed API contracts, detect compatibility regressions and compare
+vendor software releases before deployment.
+
+The SDK and optional conformance toolkit support complementary
+developer workflows without requiring testing dependencies
+for standard SDK usage.
+
+| Developer need | Product response |
+| --- | --- |
+| Build an integration | Strictly typed asynchronous Python SDK |
+| Understand API behavior | Explicit contracts and structured API errors |
+| Verify compatibility | Optional API conformance toolkit |
+| Detect unexpected responses | Security regression and property-based tests |
+| Validate hardware behavior | Reproducible read-only physical validation |
+| Compare vendor releases | Structured compatibility reports |
+| Verify package integrity | SHA-256 checksums, SBOMs and attestations |
+
+[Explore the SDK](https://github.com/ChristophKomenda/python-pironman) ·
+[Install from PyPI](https://pypi.org/project/python-pironman/) ·
+[Security policy](https://github.com/ChristophKomenda/python-pironman/security/policy)
+
+### Secure software delivery
+
+**Build trust into the product lifecycle.**
+
+Trust is part of the product experience.
+
+Users, developers and maintainers should be able to understand
+how software is tested, built, distributed and maintained.
+
+The Pironman ecosystem applies security and supply chain
+controls alongside usability, API compatibility and
+engineering quality.
+
+```mermaid
+flowchart LR
+    A["Design"] --> B["Build"]
+    B --> C["Validate"]
+    C --> D["Secure"]
+    D --> E["Publish"]
+    E --> F["Monitor"]
+    F --> A
+```
+
+| Security area | Engineering approach |
+| --- | --- |
+| API security | Explicit contracts, endpoint restrictions and malformed-response testing |
+| Dependency integrity | Hash-verified lockfiles and immutable CI action references |
+| Security testing | CodeQL, Hypothesis and dependency vulnerability auditing |
+| Supply chain transparency | CycloneDX software bills of materials |
+| Artifact integrity | SHA-256 checksums and verified release artifacts |
+| Release provenance | PyPI PEP 740 attestations and Sigstore bundles |
+| Repository governance | Required CI checks and least-privilege permissions |
+| Vulnerability management | Dependabot and coordinated vulnerability disclosure |
+| Security transparency | Threat models and OpenSSF Scorecard evidence |
+
+#### Verified release evidence
+
+Recorded on December 4, 2026.
+
+| Validation | SDK v0.8.0 | Integration v1.13.2 |
+| --- | --- | --- |
+| OpenSSF Scorecard | 6.4/10 | 6.7/10 before publication |
+| Release provenance | Verified PEP 740 attestations | Verified portable Sigstore bundles |
+| Dependency integrity | 18 hash-verified lockfiles | Hash-locked dependencies |
+| Physical validation | 2/2 devices, 26/26 read-only checks | Two devices passed strict SDK conformance |
+| Release integrity | Byte-identical dry-run artifacts | Deterministic archive verified |
+| Software bill of materials | CycloneDX | SDK runtime SBOM and tooling inventories |
+
+Additional recorded integration results:
+
+- 57 Dependabot alerts reduced to zero.
+- OpenSSF vulnerability assessment: 10/10.
+- OpenSSF pinned-dependencies assessment: 10/10.
+- Ten resolved integration dependencies audited without reported vulnerabilities.
+- All 14 required repository quality gates passed.
+- All eight expected main workflows passed.
+
+Additional recorded SDK results:
+
+- 100% statement and branch coverage gates passed.
+- 690 pinned dependency entries.
+- 20,172 SHA-256 hash entries.
+- PyPI Trusted Publishing completed successfully.
+- Wheel and source distribution attestations verified.
+- No new mandatory runtime dependencies.
+
+[SDK v0.8.0 release evidence](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.8.0) ·
+[Integration v1.13.2 release evidence](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.13.2)
+
+<details>
+<summary><strong>Security and validation boundaries</strong></summary>
+
+- Security assessments describe a measured release baseline,
+  not a formal certification.
+- Zero reported vulnerabilities does not guarantee
+  vulnerability-free software.
+- Hash verification establishes artifact integrity,
+  not dependency safety.
+- The vendor REST API uses unencrypted local HTTP.
+- Physical API conformance is read-only and does not
+  establish full hardware-control compatibility.
+- Neither release validation performed a production deployment.
+- Additional hardware models require physical verification.
+- Core dependency updates and upstream acceptance remain
+  separate from published HACS and SDK releases.
+- Integration provenance covers the release ZIP and its
+  original distribution checksum manifest, not every
+  supplemental evidence report.
+
+</details>
+
+**Quality is not just a claim.
+It is supported by reproducible evidence.**
+
 ### Engineering quality
 
 **Confidence through reproducible testing.**
@@ -209,8 +345,8 @@ not a separate activity at the end of a release.
 | Regression protection | Automatically evaluated coverage quality gates |
 | Compatibility | Native Home Assistant lifecycle validation |
 | Hardware reliability | Read-only live-device API conformance |
-| Security | CodeQL and dependency vulnerability auditing |
-| Software delivery | Automated CI, release validation and publishing |
+| Security | CodeQL, Hypothesis, OpenSSF Scorecard, threat modeling and vulnerability auditing |
+| Software delivery | Least-privilege CI, hash-locked dependencies, SBOMs and verified attestations |
 | Transparency | Machine-readable reports and dynamic quality badges |
 
 The dynamic badges reflect the latest successfully published
@@ -230,6 +366,11 @@ Python Quality measurement from the integration's main branch.
 - Identity-bound device verification during setup, polling and writes.
 - Coverage quality gates and automatically published evidence.
 - API conformance testing and vendor compatibility reporting.
+- Property-based API security regression testing.
+- Hash-verified software supply chain controls.
+- CycloneDX software bills of materials.
+- Verified release provenance and artifact integrity.
+- Documented threat models and vulnerability disclosure.
 - Installed-wheel validation and PyPI Trusted Publishing.
 - Capability-aware hardware monitoring and local control.
 - Behavior-informed onboarding and actionable setup guidance.
@@ -314,11 +455,14 @@ Historical production validation:
 
 ### Validation boundaries
 
+- Published HACS v1.13.2 uses SDK v0.8.0.
+- The coverage figures for v1.12.1 below describe
+  historical release-specific validation.
 - HACS v1.12.1 uses SDK v0.5.0.
 - The submitted Core candidate uses SDK v0.4.0.
 - SDK v0.6.0 is independently published and validated.
-- Downstream dependency upgrades remain separate changes.
-- HACS v1.12.1 production upgrade validation remains pending.
+- Core dependency upgrades remain separate changes.
+- The recorded v1.12.1 evidence does not establish a production upgrade; consult release-specific validation records.
 - Physical SDK validation covers two Pironman 5 Max devices.
 - Additional hardware models require real-device verification.
 - Current physical conformance tests are read-only.
@@ -405,21 +549,24 @@ Open proposals do not imply upstream acceptance.
 | **Frontend & E-Commerce** | HTML, CSS, JavaScript, React, WordPress, WooCommerce, Shopify, Salesforce Commerce Cloud |
 | **SEO & Analytics** | Technical SEO, Schema.org, GA4, GTM, Core Web Vitals, CRO |
 | **Software Engineering** | Python, asyncio, aiohttp, REST APIs, typed API contracts |
-| **Quality Engineering** | pytest, statement and branch coverage, Ruff, mypy, CodeQL, regression testing, quality gates |
+| **Quality Engineering** | pytest, Hypothesis, statement and branch coverage, Ruff, mypy, regression testing, API conformance, quality gates |
+| **Security Engineering** | CodeQL, OpenSSF Scorecard, threat modeling, dependency auditing, coordinated vulnerability disclosure |
+| **Software Supply Chain** | CycloneDX SBOMs, Sigstore, PEP 740, hash-locked dependencies, artifact integrity, verified provenance |
 | **Infrastructure & IoT** | Linux, Docker, Home Assistant, MQTT, Raspberry Pi, networking, systemd |
-| **Quality & Delivery** | Git, GitHub Actions, CI/CD, PyPI, hardware conformance, Trusted Publishing, release engineering |
+| **Quality & Delivery** | Git, GitHub Actions, CI/CD, PyPI, hardware conformance, Trusted Publishing, secure release engineering |
 | **Developer Experience** | Installation UX, technical documentation, maintainer collaboration, reusable SDKs |
 
 ## How I work
 
-**Understand → Design → Build → Validate → Improve**
+**Understand → Design → Build → Validate → Secure → Improve**
 
 ```mermaid
 flowchart LR
     A["Understand"] --> B["Design"]
     B --> C["Build"]
     C --> D["Validate"]
-    D --> E["Improve"]
+    D --> S["Secure"]
+    S --> E["Improve"]
     E --> A
 ```
 
@@ -432,6 +579,7 @@ and evidence-based product development.
 | Design for behavior | Make useful actions easy to understand and complete |
 | Build for reliability | Create maintainable solutions with clear responsibilities |
 | Validate with evidence | Combine automated tests and real-world observations |
+| Secure by design | Evaluate trust boundaries, dependencies and release integrity |
 | Communicate transparently | Distinguish released, experimental and proposed functionality |
 | Improve continuously | Incorporate feedback and collaborate with maintainers |
 
@@ -449,6 +597,7 @@ trust and maintain.
 | Technical collaboration | [Explore my repositories](https://github.com/ChristophKomenda?tab=repositories) |
 | Pironman development | [Join the discussion](https://github.com/ChristophKomenda/pironman5-homeassistant-container/discussions) |
 | Hardware and API compatibility | [Explore the Python SDK and conformance toolkit](https://github.com/ChristophKomenda/python-pironman) |
+| Security and release integrity | [Review published security evidence](#secure-software-delivery) |
 
 ## Support open-source development
 
