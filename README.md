@@ -39,6 +39,41 @@ and open-source collaboration.**
 [**Explore my portfolio**](https://christophkomenda.de) ·
 [**View CV (PDF)**](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf)
 
+## Current focus — December 2026
+
+**From monitoring to actionable infrastructure intelligence.**
+
+I design and build connected digital products that help
+people understand complex systems, evaluate evidence
+and make informed decisions.
+
+My current work connects four complementary disciplines:
+
+| Discipline | Product value |
+| --- | --- |
+| UX & Behavior Design | Reduce friction and support meaningful decisions |
+| Product Engineering | Turn complex requirements into maintainable software |
+| Infrastructure Intelligence | Transform telemetry into explainable insights |
+| Secure Software Delivery | Build confidence through reproducible evidence |
+
+### Current engineering milestones
+
+- **Infrastructure NOC:** Native dashboards, prioritized
+  incidents and context-specific recommendations.
+- **Infrastructure HA Monitor:** Distributed observations,
+  explainable diagnostics and logical dependencies.
+- **Powerline2MQTT:** Adaptive link baselines and
+  evidence-based network diagnostics.
+- **Pironman ecosystem:** Typed Python SDK, API conformance,
+  native integrations and verifiable software delivery.
+
+[Explore infrastructure projects](#infrastructure--iot) ·
+[Explore Pironman](#pironman-ecosystem) ·
+[Review security evidence](#secure-software-delivery)
+
+Release maturity and validation boundaries are documented
+in the individual repositories.
+
 ## Find the work relevant to you
 
 | If you are interested in… | Start here |
@@ -81,8 +116,11 @@ reusable software and measurable engineering quality.
 | **Engineering transparency** | [Automatically published quality evidence](https://github.com/ChristophKomenda/pironman5-homeassistant-container/blob/coverage-badges/badges/quality-evidence.json) |
 | **Physical validation** | Two Pironman 5 Max devices and 26/26 strict read-only conformance checks |
 | **Package assurance** | Installed-wheel validation, consumer typing and PyPI Trusted Publishing |
-| **Native Home Assistant Core** | [Integration PR #196000](https://github.com/home-assistant/core/pull/196000), submitted for review |
+| **Native Home Assistant Core** | [Integration PR #196000](https://github.com/home-assistant/core/pull/196000), 48 successful and eight skipped CI checks at the December 5 snapshot; review remains open |
 | **Product experience** | [Behavior-informed onboarding and documentation](https://github.com/ChristophKomenda/pironman5-homeassistant-container) |
+| **Distributed infrastructure intelligence** | [Infrastructure HA Monitor v1.5.0-rc.1](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.5.0-rc.1), 459 regression tests |
+| **Adaptive network diagnostics** | [Powerline2MQTT v0.4.0-rc.1](https://github.com/ChristophKomenda/powerline2mqtt/releases/tag/v0.4.0-rc.1), 185 regression tests |
+| **Native infrastructure experience** | [Infrastructure NOC v1.3.0-rc.2](https://github.com/ChristophKomenda/infrastructure-noc/releases/tag/v1.3.0-rc.2), 135 regression tests and validated JavaScript strategy |
 | **Upstream collaboration** | SunFounder, Linux Dual WAN Failover, Weishaupt and other open-source projects |
 
 Engineering evidence is scoped to the documented test environments.
@@ -428,9 +466,16 @@ read-only foundation.
 | Native integration tests | 25/25 |
 | Integration statement coverage | 100% |
 | Measured statements | 115 |
-| Successful upstream CI checks | 48 |
+| Successful upstream CI checks (December 5 snapshot) | 48 |
 | Skipped upstream checks | 8 |
 | Target quality scale | Bronze |
+
+The Core proposal is open and ready for review at the
+December 5 snapshot. Automated review findings remain
+to be assessed.
+
+Green CI does not imply maintainer approval, official
+Core acceptance or quality-scale certification.
 
 [Core integration proposal](https://github.com/home-assistant/core/pull/196000) ·
 [Documentation PR](https://github.com/home-assistant/home-assistant.io/pull/51422) ·
@@ -460,7 +505,7 @@ Historical production validation:
   historical release-specific validation.
 - HACS v1.12.1 uses SDK v0.5.0.
 - The submitted Core candidate uses SDK v0.4.0.
-- SDK v0.6.0 is independently published and validated.
+- SDK v0.8.0 is the latest published SDK; earlier v0.6.0 figures are historical.
 - Core dependency upgrades remain separate changes.
 - The recorded v1.12.1 evidence does not establish a production upgrade; consult release-specific validation records.
 - Physical SDK validation covers two Pironman 5 Max devices.
@@ -479,46 +524,140 @@ Historical production validation:
 
 ## Infrastructure & IoT
 
-**Observe. Understand. Respond.**
+**See. Understand. Act.**
 
-Local-first tools that make complex infrastructure easier to observe,
-understand and operate.
+**Local by design. Clarity before action.**
 
-| Project | User benefit | Availability |
+Local-first products that make complex infrastructure
+easier to observe, understand and operate.
+
+From individual hardware measurements to distributed
+monitoring, adaptive diagnostics and actionable dashboards.
+
+### Infrastructure intelligence ecosystem
+
+```mermaid
+flowchart TD
+    HOST["Linux / WAN / Services"] --> MON["Infrastructure HA Monitor"]
+    PLC["Powerline networks"] --> PWR["Powerline2MQTT"]
+    WIN["Windows hardware"] --> W["Windows2MQTT"]
+    BIT["Bitcoin Core"] --> BTC["Bitcoin monitoring"]
+    PI["Pironman hardware"] --> PIR["Pironman SDK & Integration"]
+
+    MON --> HA["Home Assistant"]
+    PWR --> HA
+    W --> HA
+    BTC --> HA
+    PIR --> HA
+
+    HA --> NOC["Infrastructure NOC"]
+    NOC --> SEE["See: Infrastructure health"]
+    SEE --> UNDERSTAND["Understand: Evidence & context"]
+    UNDERSTAND --> ACT["Act: Advisory recommendations"]
+```
+
+The NOC consumes existing Home Assistant entities and
+provider assessments without replacing monitoring agents.
+
+Correlated observations and logical dependencies do not
+independently establish physical root causes.
+
+### Explore the products
+
+| Product | User benefit | Published milestone |
 | --- | --- | --- |
-| [Infrastructure NOC](https://github.com/ChristophKomenda/infrastructure-noc) | Automatic discovery and native infrastructure dashboards | [Releases](https://github.com/ChristophKomenda/infrastructure-noc/releases) |
-| [Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor) | Distributed monitoring, hardware health and incident correlation | [Releases](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases) |
-| [Powerline2MQTT](https://github.com/ChristophKomenda/powerline2mqtt) | Visibility into Powerline networks and MQTT freshness | [Releases](https://github.com/ChristophKomenda/powerline2mqtt/releases) |
-| [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | Read-only Windows telemetry with MQTT Discovery | [Releases](https://github.com/ChristophKomenda/windows2mqtt/releases) |
-| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Raspberry Pi node deployment and guarded lifecycle control | Public project |
-| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Home Assistant node monitoring | Development |
-| [Home Assistant Apps](https://github.com/ChristophKomenda/home-assistant-apps) | Centralized app distribution and versioned packages | Public repository |
+| [Infrastructure NOC](https://github.com/ChristophKomenda/infrastructure-noc) | Native dashboards, prioritized incidents and actionable evidence | [v1.3.0-rc.2](https://github.com/ChristophKomenda/infrastructure-noc/releases/tag/v1.3.0-rc.2) · RC |
+| [Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor) | Distributed monitoring, explainable correlation and logical dependencies | [v1.5.0-rc.1](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.5.0-rc.1) · RC |
+| [Powerline2MQTT](https://github.com/ChristophKomenda/powerline2mqtt) | Adaptive link baselines, network topology and diagnostics | [v0.4.0-rc.1](https://github.com/ChristophKomenda/powerline2mqtt/releases/tag/v0.4.0-rc.1) · RC |
+| [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | Windows hardware telemetry and native companion diagnostics | [v0.3.0-beta.1](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.3.0-beta.1) · Beta |
+| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Raspberry Pi node deployment and guarded lifecycle control | [v0.2.0-beta.1](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.2.0-beta.1) · Beta |
+| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Remote RPC monitoring and companion freshness diagnostics | [v0.1.0-alpha.3](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.1.0-alpha.3) · Alpha |
+| [Home Assistant Apps](https://github.com/ChristophKomenda/home-assistant-apps) | Centralized application distribution | Public repository |
+
+### Behavior design in infrastructure
+
+The goal is not simply to display more data.
+
+It is to reduce uncertainty, support situational
+awareness and make meaningful actions easier.
+
+| Operator need | Product response |
+| --- | --- |
+| See what requires attention | Prioritized incidents and health overviews |
+| Understand what changed | Structured evidence and historical observations |
+| Understand why it matters | Correlations and logical dependency context |
+| Evaluate confidence | Source freshness and diagnostic confirmation |
+| Avoid misleading conclusions | Explicit unknown states |
+| Choose the next step | Context-specific advisory recommendations |
+| Reduce unnecessary alerts | Adaptive baselines and confirmed observations |
+| Maintain continuity | Stable device and entity identities |
+
+### Engineering evidence
+
+Recorded release-specific validation:
+
+| Project | Evidence |
+| --- | --- |
+| Infrastructure NOC | 135 regression tests, JavaScript strategy and release package validation |
+| Infrastructure HA Monitor | 459 regression tests, synthetic three-host MQTT runtime, SQLite integrity |
+| Powerline2MQTT | 185 regression tests, Docker and HAOS builds, diagnostic persistence |
+| Windows2MQTT | 57 hardware readings and four native diagnostic entities on physical hardware |
+| Infrastructure HA Monitor | 27 MQTT discovery identities preserved |
+| Infrastructure NOC | 1,454 HA states evaluated and 558 infrastructure entities discovered in one installation |
+| Infrastructure NOC | 16/16 intelligence fields resolved |
 
 <details>
-<summary><strong>Selected infrastructure validation results</strong></summary>
+<summary><strong>Native production deployment follow-up</strong></summary>
 
-- **Infrastructure NOC:** Native Lovelace dashboard strategy,
-  automatic discovery, configurable filters, 33 Python unit tests,
-  JavaScript strategy tests and physical Raspberry Pi validation.
-  [Release evidence](https://github.com/ChristophKomenda/infrastructure-noc/releases/tag/v1.1.0)
+Maintainer-reported observations from December 5, 2026:
 
-- **Infrastructure HA Monitor:** 132 automated regression tests,
-  optional Linux and Pironman health providers, hierarchical MQTT
-  devices and cross-host incident correlation.
-  [Release evidence](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.3.0)
+- Infrastructure NOC v1.3.0-rc.2 deployed.
+- Native JavaScript resource verified.
+- Native WebSocket runtime validated.
+- 16/16 intelligence fields resolved.
+- Existing configuration entry preserved.
+- Four stored dashboard configurations preserved.
+- Monitoring identities preserved.
+- No matching device registry deprecation warning.
+- No hardware configuration changes.
 
-- **Windows2MQTT:** Nine operational hardware providers,
-  57 published readings and 17 passing tests.
-  Physical validation covers one HP ZBook Power G9.
-  [Release evidence](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.2.1)
-
-These results describe recorded release-specific validation.
-
-HACS-compatible repository structure does not imply official
-catalog inclusion. See the individual repositories for current
-installation requirements and compatibility limitations.
+These results describe one maintainer installation and
+do not establish universal runtime compatibility.
 
 </details>
+
+<details>
+<summary><strong>Release maturity and validation boundaries</strong></summary>
+
+- Release candidates, beta and alpha releases remain
+  experimental.
+- Synthetic multi-host validation is distinguished
+  from physical production validation.
+- Long-term stability and broader runtime compatibility
+  remain separate validation gates.
+- Adaptive diagnostic classifications are advisory.
+- Logical dependencies do not prove physical root causes.
+- HACS-compatible repository structure does not imply
+  official catalog inclusion.
+- Stable releases remain available separately.
+
+</details>
+
+### Secure and maintainable infrastructure
+
+The infrastructure projects follow the same engineering
+principles as the Pironman ecosystem:
+
+- Explicit compatibility boundaries.
+- Reproducible regression testing.
+- Local-first architecture.
+- Transparent diagnostic evidence.
+- Stable monitoring identities.
+- Safe upgrade and rollback workflows.
+- Behavior-informed user experiences.
+
+Security controls and validation depth differ by project.
+Consult individual repositories for their specific guarantees.
 
 ## Upstream contributions
 
@@ -552,7 +691,7 @@ Open proposals do not imply upstream acceptance.
 | **Quality Engineering** | pytest, Hypothesis, statement and branch coverage, Ruff, mypy, regression testing, API conformance, quality gates |
 | **Security Engineering** | CodeQL, OpenSSF Scorecard, threat modeling, dependency auditing, coordinated vulnerability disclosure |
 | **Software Supply Chain** | CycloneDX SBOMs, Sigstore, PEP 740, hash-locked dependencies, artifact integrity, verified provenance |
-| **Infrastructure & IoT** | Linux, Docker, Home Assistant, MQTT, Raspberry Pi, networking, systemd |
+| **Infrastructure & IoT** | Linux, Docker, Home Assistant, MQTT, Raspberry Pi, networking, systemd, WebSocket APIs, SQLite, distributed diagnostics, observability and infrastructure intelligence |
 | **Quality & Delivery** | Git, GitHub Actions, CI/CD, PyPI, hardware conformance, Trusted Publishing, secure release engineering |
 | **Developer Experience** | Installation UX, technical documentation, maintainer collaboration, reusable SDKs |
 
