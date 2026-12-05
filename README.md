@@ -12,8 +12,12 @@ Digital Products · Behavior Design · E-Commerce · Frontend · Open Source · 
 
 ## Design for people. Build for reliability. Improve with evidence.
 
-I make complex digital products easier to understand,
-use, trust and maintain.
+I turn complex systems into digital products that people
+can understand, use, trust and maintain.
+
+From e-commerce journeys to infrastructure intelligence,
+I connect user-centered design, product engineering
+and secure software delivery.
 
 My work connects user-centered design, behavior-informed customer
 journeys, frontend development and reliable software engineering —
@@ -41,7 +45,8 @@ and open-source collaboration.**
 
 ## Current focus — December 2026
 
-**From monitoring to actionable infrastructure intelligence.**
+**From individual products to connected, trustworthy
+digital ecosystems.**
 
 I design and build connected digital products that help
 people understand complex systems, evaluate evidence
@@ -66,8 +71,18 @@ My current work connects four complementary disciplines:
   evidence-based network diagnostics.
 - **Pironman ecosystem:** Typed Python SDK, API conformance,
   native integrations and verifiable software delivery.
+- **Bitcoin Node Intelligence:** Local and remote monitoring,
+  adaptive synchronization diagnostics, optional historical
+  observations and native dashboard experiences.
+- **Community ecosystem:** A centralized discovery and
+  distribution entry point for ten related projects,
+  including an independent upstream project.
+- **Continuous maintenance:** Reviewed dependency updates,
+  immutable GitHub Action references and reproducible
+  engineering evidence.
 
 [Explore infrastructure projects](#infrastructure--iot) ·
+[Explore the community ecosystem](#community-ecosystem--distribution) ·
 [Explore Pironman](#pironman-ecosystem) ·
 [Review security evidence](#secure-software-delivery)
 
@@ -84,6 +99,8 @@ in the individual repositories.
 | Hardware vendors and API developers | [API conformance](#api-conformance--developer-experience) |
 | Security and software supply chains | [Secure software delivery](#secure-software-delivery) |
 | Infrastructure monitoring and automation | [Infrastructure & IoT](#infrastructure--iot) |
+| Bitcoin monitoring and node diagnostics | [Bitcoin Node Intelligence](#bitcoin-node-intelligence) |
+| Home Assistant installation and product discovery | [Community ecosystem](#community-ecosystem--distribution) |
 | Open-source collaboration | [Upstream contributions](#upstream-contributions) |
 
 ---
@@ -121,6 +138,11 @@ reusable software and measurable engineering quality.
 | **Distributed infrastructure intelligence** | [Infrastructure HA Monitor v1.5.0-rc.1](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.5.0-rc.1), 459 regression tests |
 | **Adaptive network diagnostics** | [Powerline2MQTT v0.4.0-rc.1](https://github.com/ChristophKomenda/powerline2mqtt/releases/tag/v0.4.0-rc.1), 185 regression tests |
 | **Native infrastructure experience** | [Infrastructure NOC v1.3.0-rc.2](https://github.com/ChristophKomenda/infrastructure-noc/releases/tag/v1.3.0-rc.2), 135 regression tests and validated JavaScript strategy |
+| **Local Node Intelligence** | [Bitcoin Pi Node v0.3.0-beta.1](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0-beta.1), 116 regression tests |
+| **Remote Node Intelligence** | [Bitcoin Node Monitor v0.2.0-beta.1](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0-beta.1), 95 regression tests |
+| **Community distribution** | [Home Assistant Community Apps](https://github.com/ChristophKomenda/home-assistant-apps), four HAOS apps, ten presented projects and seven architecture builds |
+| **Distribution assurance** | [Community ecosystem update](https://github.com/ChristophKomenda/home-assistant-apps/pull/13), 16 regression tests and 8/8 CI checks |
+| **Continuous dependency maintenance** | [Python SDK](https://github.com/ChristophKomenda/python-pironman), five reviewed GitHub Action updates integrated with SHA-pinning preserved |
 | **Upstream collaboration** | SunFounder, Linux Dual WAN Failover, Weishaupt and other open-source projects |
 
 Engineering evidence is scoped to the documented test environments.
@@ -135,6 +157,8 @@ or quality-scale certification.
 [UX & e-commerce](#ux--e-commerce) ·
 [Pironman ecosystem](#pironman-ecosystem) ·
 [Infrastructure & IoT](#infrastructure--iot) ·
+[Bitcoin Intelligence](#bitcoin-node-intelligence) ·
+[Community ecosystem](#community-ecosystem--distribution) ·
 [Upstream contributions](#upstream-contributions) ·
 [Skills](#skills--technologies)
 
@@ -360,6 +384,23 @@ Additional recorded SDK results:
 
 </details>
 
+#### Continuous dependency maintenance
+
+December 5, 2026 maintenance snapshot:
+
+- Five SDK Dependabot updates integrated.
+- Python setup, Node setup, checkout and artifact
+  upload/download actions updated.
+- Full Action commit SHA references preserved.
+- PR validation completed successfully.
+- No SDK runtime source changes.
+- No new PyPI publication or production deployment.
+
+[Review SDK maintenance history](https://github.com/ChristophKomenda/python-pironman/pulls?q=is%3Apr+is%3Amerged+author%3Aapp%2Fdependabot)
+
+The release-specific security baseline above remains
+unchanged. Maintenance updates are recorded separately.
+
 **Quality is not just a claim.
 It is supported by reproducible evidence.**
 
@@ -570,9 +611,9 @@ independently establish physical root causes.
 | [Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor) | Distributed monitoring, explainable correlation and logical dependencies | [v1.5.0-rc.1](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.5.0-rc.1) · RC |
 | [Powerline2MQTT](https://github.com/ChristophKomenda/powerline2mqtt) | Adaptive link baselines, network topology and diagnostics | [v0.4.0-rc.1](https://github.com/ChristophKomenda/powerline2mqtt/releases/tag/v0.4.0-rc.1) · RC |
 | [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | Windows hardware telemetry and native companion diagnostics | [v0.3.0-beta.1](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.3.0-beta.1) · Beta |
-| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Raspberry Pi node deployment and guarded lifecycle control | [v0.2.0-beta.1](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.2.0-beta.1) · Beta |
-| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Remote RPC monitoring and companion freshness diagnostics | [v0.1.0-alpha.3](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.1.0-alpha.3) · Alpha |
-| [Home Assistant Apps](https://github.com/ChristophKomenda/home-assistant-apps) | Centralized application distribution | Public repository |
+| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Local Node Intelligence, adaptive diagnostics and guarded lifecycle control | [v0.3.0-beta.1](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0-beta.1) · Beta |
+| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Remote Node Intelligence, restricted RPC and historical diagnostics | [v0.2.0-beta.1](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0-beta.1) · Beta |
+| [Home Assistant Community Apps](https://github.com/ChristophKomenda/home-assistant-apps) | Centralized product discovery and verified app distribution | [Community ecosystem update](https://github.com/ChristophKomenda/home-assistant-apps/pull/13) · Merged |
 
 ### Behavior design in infrastructure
 
@@ -605,6 +646,9 @@ Recorded release-specific validation:
 | Infrastructure HA Monitor | 27 MQTT discovery identities preserved |
 | Infrastructure NOC | 1,454 HA states evaluated and 558 infrastructure entities discovered in one installation |
 | Infrastructure NOC | 16/16 intelligence fields resolved |
+| Bitcoin Pi Node | 116 Python regression tests and native JavaScript strategy validation |
+| Bitcoin Node Monitor | 95 Python regression tests and native JavaScript strategy validation |
+| Community Apps | 16 regression tests, seven native architecture builds and static distribution validation |
 
 <details>
 <summary><strong>Native production deployment follow-up</strong></summary>
@@ -659,6 +703,152 @@ principles as the Pironman ecosystem:
 Security controls and validation depth differ by project.
 Consult individual repositories for their specific guarantees.
 
+## Bitcoin Node Intelligence
+
+**Stay aware. Stay prepared. Stay ahead.**
+
+Understand Bitcoin Core node health, evaluate synchronization
+progress and recognize changes without having to interpret
+every individual telemetry value.
+
+Two complementary products support different deployment
+environments while preserving independent release channels.
+
+| Product | Designed for |
+| --- | --- |
+| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Local Raspberry Pi deployments |
+| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Existing, securely reachable remote Bitcoin Core nodes |
+
+### From telemetry to meaningful decisions
+
+| User need | Product response |
+| --- | --- |
+| Understand current node health | Explainable diagnostic assessments |
+| Follow synchronization | Observed progress and backlog trends |
+| Recognize unusual behavior | Adaptive stall assessment |
+| Understand changes over time | Optional SQLite observation history |
+| Evaluate responsiveness | RPC collection-duration baselines |
+| Recognize connectivity changes | Observed peer connectivity and recoveries |
+| Choose the next step | Diagnostic evidence and advisory recommendations |
+| Explore the system | Native Home Assistant dashboard strategies |
+
+### Published beta milestones
+
+| Validation | Local Node Intelligence | Remote Node Intelligence |
+| --- | ---: | ---: |
+| Published beta | [v0.3.0-beta.1](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0-beta.1) | [v0.2.0-beta.1](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0-beta.1) |
+| Python regression tests | 116 | 95 |
+| Existing MQTT discovery entities | 21 | 19 |
+| Additional Intelligence entities | 19 | 19 |
+| Optional companion entities | 5 | 5 |
+| Intended total entities | 45 | 43 |
+| Additional mandatory runtime dependencies | 0 | 0 |
+
+Together, the products provide 211 Python regression tests
+and up to 88 intended entities across both deployments.
+
+Both preserve the existing RPC method boundaries and
+MQTT discovery identities in the recorded validation scope.
+
+<details>
+<summary><strong>Validation and beta boundaries</strong></summary>
+
+- Both hardened source trees and published release tags
+  were verified.
+- Native JavaScript strategies passed regression validation.
+- Earlier isolated Home Assistant and MQTT validation
+  used simulated RPC observations.
+- Physical Bitcoin Core validation, complete publisher
+  runtime validation, authorization, browser rendering,
+  broader identity isolation and upgrade/rollback
+  validation remain separate gates.
+- Full HAOS runtime validation remains pending.
+- Historical connectivity observations do not establish
+  network uptime.
+- Adaptive diagnostics are advisory.
+- These releases do not yet provide the same software
+  supply-chain evidence as the Pironman ecosystem.
+- No production Bitcoin Core lifecycle changes were made
+  as part of the beta publication.
+
+</details>
+
+## Community ecosystem & distribution
+
+**Connect. Monitor. Automate.**
+
+Discover the right product, understand its requirements
+and choose the installation path that matches your system.
+
+The independent
+[Home Assistant Community Apps repository](https://github.com/ChristophKomenda/home-assistant-apps)
+brings related products together without forcing them
+into a single deployment architecture.
+
+[![Distribution validation](https://github.com/ChristophKomenda/home-assistant-apps/actions/workflows/validate.yml/badge.svg)](https://github.com/ChristophKomenda/home-assistant-apps/actions/workflows/validate.yml)
+[![Architecture builds](https://github.com/ChristophKomenda/home-assistant-apps/actions/workflows/build-apps.yml/badge.svg)](https://github.com/ChristophKomenda/home-assistant-apps/actions/workflows/build-apps.yml)
+
+```mermaid
+flowchart TD
+    HUB["Community ecosystem"]
+    HUB --> APPS["Supervisor apps"]
+    HUB --> HA["Native integrations"]
+    HUB --> HOST["Host tools"]
+    HUB --> DEV["Developer tools"]
+    APPS --> A["HAOS app store"]
+    HA --> H["HACS or manual installation"]
+    HOST --> L["Linux and Windows"]
+    DEV --> P["PyPI and upstream repositories"]
+```
+
+### Choose the right distribution path
+
+| Distribution | Purpose |
+| --- | --- |
+| HAOS apps | Install supported services through one Supervisor repository |
+| Native integrations | Extend Home Assistant with device and service integrations |
+| Host tools | Monitor external operating systems and local services |
+| Developer tools | Build integrations and validate API compatibility |
+
+The community catalog presents ten related projects,
+including an independent upstream connectivity project.
+
+Four versioned HAOS apps are distributed directly.
+Other projects retain their own installation instructions,
+dependencies and release channels.
+
+### Current app catalog
+
+| App | Published version |
+| --- | --- |
+| [Powerline2MQTT](https://github.com/ChristophKomenda/home-assistant-apps/tree/main/powerline2mqtt) | 0.4.0-rc.1 |
+| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/home-assistant-apps/tree/main/bitcoin-node-monitor) | 0.2.0-beta.1 |
+| [Infrastructure HA Monitor](https://github.com/ChristophKomenda/home-assistant-apps/tree/main/infrastructure-ha-monitor) | 0.1.0-alpha.2 |
+| [Pironman IR Receiver](https://github.com/ChristophKomenda/home-assistant-apps/tree/main/pironman-ir-receiver) | 0.2.2 |
+
+HAOS app versions may differ from the versions of their
+corresponding native integrations or host tools.
+
+### Distribution engineering
+
+- Published upstream releases resolved to exact commits.
+- SHA-256 package content verification.
+- Automated, reviewable upstream synchronization.
+- Compatible GitHub CLI pagination.
+- Sixteen regression tests.
+- Seven native ARM64 and AMD64 architecture builds.
+- Eight successful CI checks at the December 5 baseline.
+- English and German ecosystem documentation.
+
+Package integrity and successful builds do not imply
+complete HAOS runtime or hardware compatibility.
+
+[Explore the community ecosystem](https://github.com/ChristophKomenda/home-assistant-apps) ·
+[Review pinned sources](https://github.com/ChristophKomenda/home-assistant-apps/blob/main/SOURCES.md) ·
+[View distribution evidence](https://github.com/ChristophKomenda/home-assistant-apps/pull/13)
+
+[![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FChristophKomenda%2Fhome-assistant-apps)
+
 ## Upstream contributions
 
 I contribute reproducible findings, focused patches,
@@ -694,6 +884,8 @@ Open proposals do not imply upstream acceptance.
 | **Infrastructure & IoT** | Linux, Docker, Home Assistant, MQTT, Raspberry Pi, networking, systemd, WebSocket APIs, SQLite, distributed diagnostics, observability and infrastructure intelligence |
 | **Quality & Delivery** | Git, GitHub Actions, CI/CD, PyPI, hardware conformance, Trusted Publishing, secure release engineering |
 | **Developer Experience** | Installation UX, technical documentation, maintainer collaboration, reusable SDKs |
+| **Product Distribution** | HAOS apps, HACS integrations, PyPI, upstream release synchronization, package provenance, multi-architecture validation |
+| **Diagnostic Intelligence** | Adaptive baselines, observation continuity, explainable assessments, historical telemetry and native dashboards |
 
 ## How I work
 
@@ -737,6 +929,8 @@ trust and maintain.
 | Pironman development | [Join the discussion](https://github.com/ChristophKomenda/pironman5-homeassistant-container/discussions) |
 | Hardware and API compatibility | [Explore the Python SDK and conformance toolkit](https://github.com/ChristophKomenda/python-pironman) |
 | Security and release integrity | [Review published security evidence](#secure-software-delivery) |
+| Home Assistant products and installation | [Explore the community ecosystem](https://github.com/ChristophKomenda/home-assistant-apps) |
+| Infrastructure and Bitcoin diagnostics | [Explore infrastructure intelligence](#infrastructure--iot) |
 
 ## Support open-source development
 
