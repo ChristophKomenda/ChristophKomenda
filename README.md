@@ -19,14 +19,12 @@ From e-commerce journeys to infrastructure intelligence,
 I connect user-centered design, product engineering
 and secure software delivery.
 
-My work connects user-centered design, behavior-informed customer
-journeys, frontend development and reliable software engineering —
-from e-commerce experiences to local-first IoT,
-developer tools and secure software delivery.
+**From the first interaction to the verified release.**
 
 I build across the product lifecycle:
-from the first user interaction to typed API contracts,
-physical hardware validation and verifiable release artifacts.
+from user journeys and accessible interfaces to secure APIs,
+physical hardware validation, native dashboards and
+verifiable software distribution.
 
 - **Design for people:** reduce friction and make complex interactions intuitive.
 - **Build for reliability:** turn product ideas into maintainable, tested software.
@@ -77,6 +75,10 @@ My current work connects four complementary disciplines:
 - **Community ecosystem:** A centralized discovery and
   distribution entry point for ten related projects,
   including an independent upstream project.
+- **Linux DNAT Bridge:** Secure connectivity diagnostics,
+  historical intelligence, native Home Assistant integration
+  and responsive dashboards — from standalone Linux tooling
+  to a validated product experience.
 - **Continuous maintenance:** Reviewed dependency updates,
   immutable GitHub Action references and reproducible
   engineering evidence.
@@ -143,6 +145,9 @@ reusable software and measurable engineering quality.
 | **Community distribution** | [Home Assistant Community Apps](https://github.com/ChristophKomenda/home-assistant-apps), four HAOS apps, ten presented projects and seven architecture builds |
 | **Distribution assurance** | [Community ecosystem update](https://github.com/ChristophKomenda/home-assistant-apps/pull/13), 16 regression tests and 8/8 CI checks |
 | **Continuous dependency maintenance** | [Python SDK](https://github.com/ChristophKomenda/python-pironman), five reviewed GitHub Action updates integrated with SHA-pinning preserved |
+| **Secure connectivity intelligence** | [Linux DNAT Bridge v0.5.0-rc.1](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.5.0-rc.1), 191 automated tests and 114 runtime/browser checks |
+| **Responsive infrastructure UX** | [Linux DNAT Bridge browser evidence](https://github.com/ChristophKomenda/linux-dnat-bridge/blob/main/docs/validation/dashboard-browser.json), 72 successful Chromium checks across three window sizes |
+| **Native connectivity integration** | [Linux DNAT Bridge HA validation](https://github.com/ChristophKomenda/linux-dnat-bridge/blob/main/docs/validation/home-assistant-runtime.md), Home Assistant Container 2026.11.1 and 2026.12.0 |
 | **Upstream collaboration** | SunFounder, Linux Dual WAN Failover, Weishaupt and other open-source projects |
 
 Engineering evidence is scoped to the documented test environments.
@@ -584,12 +589,17 @@ flowchart TD
     WIN["Windows hardware"] --> W["Windows2MQTT"]
     BIT["Bitcoin Core"] --> BTC["Bitcoin monitoring"]
     PI["Pironman hardware"] --> PIR["Pironman SDK & Integration"]
+    DNAT["Private IPv4 endpoints"] --> BRIDGE["Linux DNAT Bridge"]
+    BRIDGE --> SECURE["Read-only HTTPS API"]
+    SECURE --> NATIVE["Native DNAT integration"]
 
     MON --> HA["Home Assistant"]
     PWR --> HA
     W --> HA
     BTC --> HA
     PIR --> HA
+    NATIVE --> HA
+    NATIVE --> DASH["Connectivity Intelligence Dashboard"]
 
     HA --> NOC["Infrastructure NOC"]
     NOC --> SEE["See: Infrastructure health"]
@@ -613,7 +623,101 @@ independently establish physical root causes.
 | [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | Windows hardware telemetry and native companion diagnostics | [v0.3.0-beta.1](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.3.0-beta.1) · Beta |
 | [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Local Node Intelligence, adaptive diagnostics and guarded lifecycle control | [v0.3.0-beta.1](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0-beta.1) · Beta |
 | [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Remote Node Intelligence, restricted RPC and historical diagnostics | [v0.2.0-beta.1](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0-beta.1) · Beta |
+| [Linux DNAT Bridge](https://github.com/ChristophKomenda/linux-dnat-bridge) | Secure endpoint diagnostics, historical connectivity intelligence and native dashboards | [v0.5.0-rc.1](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.5.0-rc.1) · RC / [v0.4.0](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.4.0) · Stable |
 | [Home Assistant Community Apps](https://github.com/ChristophKomenda/home-assistant-apps) | Centralized product discovery and verified app distribution | [Community ecosystem update](https://github.com/ChristophKomenda/home-assistant-apps/pull/13) · Merged |
+
+### Linux DNAT Bridge — Connectivity Intelligence
+
+**Preserve connectivity. Detect failures. Restore confidence.**
+
+[![Stable release](https://img.shields.io/github/v/release/ChristophKomenda/linux-dnat-bridge?label=stable)](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/latest)
+[![Release candidate](https://img.shields.io/badge/preview-v0.5.0--rc.1-007ec6)](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.5.0-rc.1)
+[![CI](https://github.com/ChristophKomenda/linux-dnat-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/ChristophKomenda/linux-dnat-bridge/actions/workflows/ci.yml)
+
+Keep track of private endpoint connectivity when
+devices move between networks.
+
+Linux DNAT Bridge combines standalone Linux network
+diagnostics with secure, local-first connectivity
+intelligence and a native Home Assistant experience.
+
+| User need | Product response |
+| --- | --- |
+| Preserve endpoint connectivity | Versioned configuration and host-local IPv4 redirect planning |
+| Understand connection failures | Direct and redirected TCP endpoint comparisons |
+| Recognize instability | Historical observations and flapping detection |
+| Understand recovery | Observed outage and recovery information |
+| Reduce uncertainty | Explicit stale, unknown and unavailable states |
+| Monitor multiple systems | Stable host identities and dynamic entity discovery |
+| Focus on relevant problems | Failure-first dashboards and expandable diagnostics |
+| Trust software delivery | Commit-pinned CI, verified artifacts and a Python package SBOM |
+
+#### From network diagnostics to product experience
+
+```mermaid
+flowchart LR
+    L["Linux host"] --> C["Connectivity collector"]
+    C --> S["Atomic snapshots"]
+    C --> H["SQLite history"]
+    S --> A["Read-only HTTPS API"]
+    H --> A
+    A --> HA["Native HA integration"]
+    HA --> UI["Responsive dashboard"]
+    HA --> AUTO["User-defined automations"]
+```
+
+The Home Assistant integration does not modify firewall rules.
+
+The dashboard uses native Home Assistant entity states
+without exposing Linux API credentials to the browser.
+
+#### Release validation — v0.5.0-rc.1
+
+| Validation area | Successful checks |
+| --- | ---: |
+| Linux core regression | 153 |
+| Home Assistant client contract | 20 |
+| Frontend contract | 18 |
+| Initial HA runtime validation | 28 |
+| Chromium browser validation | 72 |
+| Dashboard HA runtime regression | 14 |
+| **Cumulative validation scope** | **305** |
+
+The validation scope includes repeated checks across
+different runtime and browser environments.
+
+- Home Assistant Container 2026.11.1 and 2026.12.0.
+- ARM64 isolated runtime validation.
+- Dynamic discovery from 23 to 47 entities.
+- Stable entity identity preservation.
+- Chromium checks at 360, 768 and 1440 pixel window sizes.
+- Verified HTTPS transport and resource integrity.
+- Clean wheel and source distribution installation.
+- SHA-256 release checksums and CycloneDX Python package SBOM.
+
+[Explore Linux DNAT Bridge](https://github.com/ChristophKomenda/linux-dnat-bridge) ·
+[Release candidate](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.5.0-rc.1) ·
+[Stable release](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.4.0) ·
+[Dashboard documentation](https://github.com/ChristophKomenda/linux-dnat-bridge/blob/main/docs/dashboard.md)
+
+<details>
+<summary><strong>Release maturity and validation boundaries</strong></summary>
+
+- v0.4.0 remains the standalone stable release.
+- v0.5.0-rc.1 is a published pre-release.
+- Runtime validation used synthetic connectivity observations.
+- Full HACS installation and Home Assistant OS validation remain pending.
+- Browser validation used a standalone Chromium DOM harness.
+- Integrated Lovelace rendering and extended configuration lifecycle validation remain pending.
+- Multi-host frontend behavior is tested; full multi-host backend lifecycle validation remains separate.
+- MQTT and specific Infrastructure NOC integration are deferred.
+- Sample success rate is not continuous uptime.
+- TCP reachability does not establish NAT ownership, device identity or application health.
+- Experimental firewall mutation is not recommended for production migration.
+- The SBOM covers the standalone Python distribution and its declared runtime dependencies.
+- No production firewall changes were made during release publication.
+
+</details>
 
 ### Behavior design in infrastructure
 
@@ -632,6 +736,8 @@ awareness and make meaningful actions easier.
 | Choose the next step | Context-specific advisory recommendations |
 | Reduce unnecessary alerts | Adaptive baselines and confirmed observations |
 | Maintain continuity | Stable device and entity identities |
+| Reduce cognitive load | Failure-first presentation and progressive disclosure |
+| Recognize stale information | Explicit data freshness and unavailable states |
 
 ### Engineering evidence
 
@@ -649,6 +755,8 @@ Recorded release-specific validation:
 | Bitcoin Pi Node | 116 Python regression tests and native JavaScript strategy validation |
 | Bitcoin Node Monitor | 95 Python regression tests and native JavaScript strategy validation |
 | Community Apps | 16 regression tests, seven native architecture builds and static distribution validation |
+| Linux DNAT Bridge | 191 automated tests, 114 runtime/browser checks, verified release artifacts and a package SBOM |
+| Linux DNAT Bridge | Dynamic discovery of 47 entities, verified HTTPS and dual-version HA Container validation |
 
 <details>
 <summary><strong>Native production deployment follow-up</strong></summary>
@@ -886,6 +994,8 @@ Open proposals do not imply upstream acceptance.
 | **Developer Experience** | Installation UX, technical documentation, maintainer collaboration, reusable SDKs |
 | **Product Distribution** | HAOS apps, HACS integrations, PyPI, upstream release synchronization, package provenance, multi-architecture validation |
 | **Diagnostic Intelligence** | Adaptive baselines, observation continuity, explainable assessments, historical telemetry and native dashboards |
+| **Network Engineering** | IPv4 DNAT, iptables, nftables, TCP connectivity diagnostics, TLS, routing and isolated network validation |
+| **Frontend Quality** | Native Web Components, Shadow DOM, responsive dashboard design, Chromium DOM validation and accessibility-oriented interaction design |
 
 ## How I work
 
