@@ -79,6 +79,12 @@ My current work connects four complementary disciplines:
   historical intelligence, native Home Assistant integration
   and responsive dashboards — from standalone Linux tooling
   to a validated product experience.
+- **Upstream reliability & developer experience:**
+  Three merged Sendspin Bluetooth Bridge fixes spanning
+  web interaction, Bluetooth controller identity and
+  asynchronous device lifecycle, complemented by
+  submitted Docker Engine regression coverage and
+  Pi-hole recovery documentation.
 - **Continuous maintenance:** Reviewed dependency updates,
   immutable GitHub Action references and reproducible
   engineering evidence.
@@ -148,7 +154,10 @@ reusable software and measurable engineering quality.
 | **Secure connectivity intelligence** | [Linux DNAT Bridge v0.5.0-rc.1](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.5.0-rc.1), 191 automated tests and 114 runtime/browser checks |
 | **Responsive infrastructure UX** | [Linux DNAT Bridge browser evidence](https://github.com/ChristophKomenda/linux-dnat-bridge/blob/main/docs/validation/dashboard-browser.json), 72 successful Chromium checks across three window sizes |
 | **Native connectivity integration** | [Linux DNAT Bridge HA validation](https://github.com/ChristophKomenda/linux-dnat-bridge/blob/main/docs/validation/home-assistant-runtime.md), Home Assistant Container 2026.11.1 and 2026.12.0 |
-| **Upstream collaboration** | SunFounder, Linux Dual WAN Failover, Weishaupt and other open-source projects |
+| **Upstream collaboration** | SunFounder, Sendspin Bluetooth Bridge, Linux Dual WAN Failover, Weishaupt and other open-source projects |
+| **Bluetooth interoperability & UX** | Three merged upstream fixes: [device registration](https://github.com/trudenboy/sendspin-bt-bridge/pull/605), [adapter identity](https://github.com/trudenboy/sendspin-bt-bridge/pull/606) and [asynchronous state restoration](https://github.com/trudenboy/sendspin-bt-bridge/pull/609) |
+| **Container networking reliability** | [Moby regression proposal #54372](https://github.com/moby/moby/pull/54372), 17 cumulative successful test executions on ARM64; final regression 4/4 |
+| **Operational documentation** | [Pi-hole documentation proposal #1473](https://github.com/pi-hole/docs/pull/1473), host-specific Docker port binding and DNS recovery |
 
 Engineering evidence is scoped to the documented test environments.
 Coverage figures are not guarantees of defect-free software.
@@ -971,6 +980,61 @@ regression tests and technical documentation to upstream projects.
 | [Weishaupt](https://github.com/kraiz/hassio-weishaupt/pulls?q=is%3Apr+author%3AChristophKomenda) | Hardware-validated protocol and monitoring contributions |
 | [GroBro](https://github.com/robertzaage/GroBro/releases/tag/v2.8.2) | Released MQTT transport security and troubleshooting contributions |
 | [SunFounder IR community listing](https://github.com/sunfounder/home-assistant-addon/pull/27) | Community add-on documentation and interoperability |
+
+### Recent upstream work — December 7, 2026
+
+**Observe. Understand. Improve.**
+
+Real-world infrastructure observations inform my
+contributions beyond my own products.
+
+I reproduce issues, isolate their causes, validate
+focused changes and communicate their boundaries.
+
+| Project | User or maintainer value | Status |
+| --- | --- | --- |
+| [Sendspin Bluetooth Bridge #605](https://github.com/trudenboy/sendspin-bt-bridge/pull/605) | Correct manual Bluetooth device registration in the web interface | Merged |
+| [Sendspin Bluetooth Bridge #606](https://github.com/trudenboy/sendspin-bt-bridge/pull/606) | Resolve the default BlueZ controller identity without assuming hci0, supporting AVRCP forwarding | Merged |
+| [Sendspin Bluetooth Bridge #609](https://github.com/trudenboy/sendspin-bt-bridge/pull/609) | Restore persisted device release state without a redundant blocking disconnect | Merged |
+| [Docker Engine / Moby #54372](https://github.com/moby/moby/pull/54372) | Regression coverage for daemon restoration when a configured host IP address is temporarily unavailable | Open; test-only proposal |
+| [Pi-hole Docs #1473](https://github.com/pi-hole/docs/pull/1473) | Explain host-specific port binding failures, manual recovery and TCP/UDP DNS verification | Open; documentation proposal |
+
+### From operational observations to upstream improvements
+
+```mermaid
+flowchart LR
+    A["Observe"] --> B["Reproduce"]
+    B --> C["Understand"]
+    C --> D["Improve"]
+    D --> E["Validate"]
+    E --> F["Contribute"]
+    F --> G["Maintainer feedback"]
+    G --> A
+```
+
+The goal is to turn real-world operational friction
+into maintainable improvements that benefit the
+wider open-source community.
+
+<details>
+<summary><strong>Validation evidence and contribution boundaries</strong></summary>
+
+- Three Sendspin Bluetooth Bridge contributions merged
+  upstream on December 7, 2026.
+- Moby regression testing performed on Debian 13 ARM64
+  in an isolated KVM environment.
+- Source-built Docker daemon validation.
+- Seventeen cumulative successful test executions.
+- Four successful final hardened regression runs.
+- Pi-hole troubleshooting documentation submitted
+  following an observed Docker startup failure.
+- Moby contribution is test-only and does not change
+  production code.
+- Published release inclusion of the merged Bluetooth
+  changes is not asserted here.
+- Open proposals remain subject to maintainer review.
+
+</details>
 
 Adopted contributions are distinguished from directly merged PRs.
 Open proposals do not imply upstream acceptance.
