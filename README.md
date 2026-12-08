@@ -43,8 +43,15 @@ and open-source collaboration.**
 
 ## Current focus — December 2026
 
-**From individual products to connected, trustworthy
-digital ecosystems.**
+**From product ideas to reliable releases.
+From individual tools to connected ecosystems.**
+
+My current focus is the transition from product development
+to sustainable distribution, adoption and continuous improvement.
+
+I connect user-centered design with independently released
+software, clear installation journeys and transparent
+engineering evidence.
 
 I design and build connected digital products that help
 people understand complex systems, evaluate evidence
@@ -59,6 +66,33 @@ My current work connects four complementary disciplines:
 | Infrastructure Intelligence | Transform telemetry into explainable insights |
 | Secure Software Delivery | Build confidence through reproducible evidence |
 
+### From development to distribution
+
+Four complementary products have reached new stable
+release milestones:
+
+| Product | Stable release | User value |
+| --- | --- | --- |
+| [Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor) | [v1.5.0](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.5.0) | Understand infrastructure incidents across Linux hosts |
+| [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | [v0.4.0](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.4.0) | Bring Windows telemetry into Home Assistant |
+| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | [v0.3.0](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0) | Understand local Bitcoin Core node health |
+| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | [v0.2.0](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0) | Monitor existing remote Bitcoin Core nodes |
+
+**Discover. Install. Understand. Act.**
+
+The [Home Assistant Community Apps ecosystem](https://github.com/ChristophKomenda/home-assistant-apps)
+connects these independent products through a shared
+discovery experience, installation guidance and release
+transparency.
+
+[Explore the ecosystem](https://github.com/ChristophKomenda/home-assistant-apps) ·
+[Compare upstream releases](https://github.com/ChristophKomenda/home-assistant-apps#upstream-release-overview)
+
+Stable release labels describe published upstream software.
+They do not automatically establish official HACS inclusion,
+complete HAOS compatibility or production readiness in
+every environment.
+
 ### Current engineering milestones
 
 - **Infrastructure NOC:** Native dashboards, prioritized
@@ -72,9 +106,12 @@ My current work connects four complementary disciplines:
 - **Bitcoin Node Intelligence:** Local and remote monitoring,
   adaptive synchronization diagnostics, optional historical
   observations and native dashboard experiences.
-- **Community ecosystem:** A centralized discovery and
-  distribution entry point for ten related projects,
-  including an independent upstream project.
+- **Community ecosystem:** A centralized product discovery
+  and distribution hub for Home Assistant apps, native
+  integrations, host agents and developer tools.
+  Environment-specific onboarding and transparent stable
+  and preview release channels help users choose the
+  right solution.
 - **Linux DNAT Bridge:** Secure connectivity diagnostics,
   historical intelligence, native Home Assistant integration
   and responsive dashboards — from standalone Linux tooling
@@ -141,14 +178,14 @@ reusable software and measurable engineering quality.
 | **Engineering transparency** | [Automatically published quality evidence](https://github.com/ChristophKomenda/pironman5-homeassistant-container/blob/coverage-badges/badges/quality-evidence.json) |
 | **Physical validation** | Two Pironman 5 Max devices and 26/26 strict read-only conformance checks |
 | **Package assurance** | Installed-wheel validation, consumer typing and PyPI Trusted Publishing |
-| **Native Home Assistant Core** | [Integration PR #196000](https://github.com/home-assistant/core/pull/196000), 48 successful and eight skipped CI checks at the December 5 snapshot; review remains open |
+| **Native Home Assistant Core** | [Integration PR #196000](https://github.com/home-assistant/core/pull/196000), 48 successful and eight skipped CI checks at the December 5 snapshot; closed without merge |
 | **Product experience** | [Behavior-informed onboarding and documentation](https://github.com/ChristophKomenda/pironman5-homeassistant-container) |
 | **Distributed infrastructure intelligence** | [Infrastructure HA Monitor v1.5.0-rc.1](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.5.0-rc.1), 459 regression tests |
 | **Adaptive network diagnostics** | [Powerline2MQTT v0.4.0-rc.1](https://github.com/ChristophKomenda/powerline2mqtt/releases/tag/v0.4.0-rc.1), 185 regression tests |
 | **Native infrastructure experience** | [Infrastructure NOC v1.3.0-rc.2](https://github.com/ChristophKomenda/infrastructure-noc/releases/tag/v1.3.0-rc.2), 135 regression tests and validated JavaScript strategy |
 | **Local Node Intelligence** | [Bitcoin Pi Node v0.3.0-beta.1](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0-beta.1), 116 regression tests |
 | **Remote Node Intelligence** | [Bitcoin Node Monitor v0.2.0-beta.1](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0-beta.1), 95 regression tests |
-| **Community distribution** | [Home Assistant Community Apps](https://github.com/ChristophKomenda/home-assistant-apps), four HAOS apps, ten presented projects and seven architecture builds |
+| **Community distribution** | [Home Assistant Community Apps](https://github.com/ChristophKomenda/home-assistant-apps), four versioned HAOS apps, independent upstream release channels and seven architecture builds at the recorded baseline |
 | **Distribution assurance** | [Community ecosystem update](https://github.com/ChristophKomenda/home-assistant-apps/pull/13), 16 regression tests and 8/8 CI checks |
 | **Continuous dependency maintenance** | [Python SDK](https://github.com/ChristophKomenda/python-pironman), five reviewed GitHub Action updates integrated with SHA-pinning preserved |
 | **Secure connectivity intelligence** | [Linux DNAT Bridge v0.5.0-rc.1](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.5.0-rc.1), 191 automated tests and 114 runtime/browser checks |
@@ -162,8 +199,10 @@ reusable software and measurable engineering quality.
 Engineering evidence is scoped to the documented test environments.
 Coverage figures are not guarantees of defect-free software.
 
-The native Home Assistant Core integration remains a submitted
-proposal. Local validation does not imply official acceptance
+The native Home Assistant Core integration was submitted
+as an upstream proposal. Current status: **Closed without merge**.
+
+Local validation does not imply official acceptance
 or quality-scale certification.
 
 ## Explore my work
@@ -278,7 +317,7 @@ flowchart TD
 | [python-pironman](https://github.com/ChristophKomenda/python-pironman) | Strictly typed asynchronous API client | [Published on PyPI](https://pypi.org/project/python-pironman/) |
 | [API conformance toolkit](https://github.com/ChristophKomenda/python-pironman) | API validation, compatibility comparison and regression detection | Released |
 | [IR receiver add-on](https://github.com/ChristophKomenda/home-assistant-addon) | Community infrared interoperability | Experimental |
-| [Home Assistant Core PR #196000](https://github.com/home-assistant/core/pull/196000) | Minimal native read-only integration | Submitted; open for review |
+| [Home Assistant Core PR #196000](https://github.com/home-assistant/core/pull/196000) | Minimal native read-only integration | Closed without merge |
 
 ### API conformance & developer experience
 
@@ -627,11 +666,11 @@ independently establish physical root causes.
 | Product | User benefit | Published milestone |
 | --- | --- | --- |
 | [Infrastructure NOC](https://github.com/ChristophKomenda/infrastructure-noc) | Native dashboards, prioritized incidents and actionable evidence | [v1.3.0-rc.2](https://github.com/ChristophKomenda/infrastructure-noc/releases/tag/v1.3.0-rc.2) · RC |
-| [Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor) | Distributed monitoring, explainable correlation and logical dependencies | [v1.5.0-rc.1](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.5.0-rc.1) · RC |
+| [Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor) | Distributed monitoring, explainable correlation and logical dependencies | [v1.5.0](https://github.com/ChristophKomenda/infrastructure-ha-monitor/releases/tag/v1.5.0) · Stable |
 | [Powerline2MQTT](https://github.com/ChristophKomenda/powerline2mqtt) | Adaptive link baselines, network topology and diagnostics | [v0.4.0-rc.1](https://github.com/ChristophKomenda/powerline2mqtt/releases/tag/v0.4.0-rc.1) · RC |
-| [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | Windows hardware telemetry and native companion diagnostics | [v0.3.0-beta.1](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.3.0-beta.1) · Beta |
-| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Local Node Intelligence, adaptive diagnostics and guarded lifecycle control | [v0.3.0-beta.1](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0-beta.1) · Beta |
-| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Remote Node Intelligence, restricted RPC and historical diagnostics | [v0.2.0-beta.1](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0-beta.1) · Beta |
+| [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | Windows hardware telemetry and native companion diagnostics | [v0.4.0](https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.4.0) · Stable |
+| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Local Node Intelligence, adaptive diagnostics and guarded lifecycle control | [v0.3.0](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0) · Stable |
+| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Remote Node Intelligence, restricted RPC and historical diagnostics | [v0.2.0](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0) · Stable |
 | [Linux DNAT Bridge](https://github.com/ChristophKomenda/linux-dnat-bridge) | Secure endpoint diagnostics, historical connectivity intelligence and native dashboards | [v0.5.0-rc.1](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.5.0-rc.1) · RC / [v0.4.0](https://github.com/ChristophKomenda/linux-dnat-bridge/releases/tag/v0.4.0) · Stable |
 | [Home Assistant Community Apps](https://github.com/ChristophKomenda/home-assistant-apps) | Centralized product discovery and verified app distribution | [Community ecosystem update](https://github.com/ChristophKomenda/home-assistant-apps/pull/13) · Merged |
 
@@ -831,6 +870,15 @@ every individual telemetry value.
 Two complementary products support different deployment
 environments while preserving independent release channels.
 
+Both products now have published stable releases:
+
+- [Bitcoin Pi Node v0.3.0](https://github.com/ChristophKomenda/bitcoin-pi-node/releases/tag/v0.3.0)
+- [Bitcoin Node Monitor v0.2.0](https://github.com/ChristophKomenda/bitcoin-node-monitor/releases/tag/v0.2.0)
+
+The historical validation evidence below describes the
+earlier beta milestones. Consult the stable release notes
+for current release-specific evidence.
+
 | Product | Designed for |
 | --- | --- |
 | [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Local Raspberry Pi deployments |
@@ -849,7 +897,7 @@ environments while preserving independent release channels.
 | Choose the next step | Diagnostic evidence and advisory recommendations |
 | Explore the system | Native Home Assistant dashboard strategies |
 
-### Published beta milestones
+### Historical beta validation milestones
 
 | Validation | Local Node Intelligence | Remote Node Intelligence |
 | --- | ---: | ---: |
@@ -927,8 +975,16 @@ flowchart TD
 | Host tools | Monitor external operating systems and local services |
 | Developer tools | Build integrations and validate API compatibility |
 
-The community catalog presents ten related projects,
+The community catalog brings together complementary
+hardware, infrastructure, connectivity and developer products,
 including an independent upstream connectivity project.
+
+The expanded discovery experience includes Linux DNAT Bridge,
+environment-specific installation guidance and an overview
+of published stable and preview releases.
+
+[Community ecosystem refresh](https://github.com/ChristophKomenda/home-assistant-apps/pull/14) ·
+[Upstream release overview](https://github.com/ChristophKomenda/home-assistant-apps#upstream-release-overview)
 
 Four versioned HAOS apps are distributed directly.
 Other projects retain their own installation instructions,
@@ -945,6 +1001,25 @@ dependencies and release channels.
 
 HAOS app versions may differ from the versions of their
 corresponding native integrations or host tools.
+
+### Product discovery and adoption
+
+The ecosystem supports different user journeys without
+forcing unrelated products into a single architecture.
+
+| User need | Distribution experience |
+| --- | --- |
+| Find the right product | Goal-oriented ecosystem catalog |
+| Understand compatibility | Environment-specific installation guidance |
+| Choose a release | Stable and preview release transparency |
+| Install a service | Versioned Supervisor app packages |
+| Extend Home Assistant | Native integrations and companions |
+| Monitor external systems | Independent Linux and Windows host agents |
+| Build an integration | Reusable SDK and API conformance tools |
+
+Individual HACS catalog submissions remain subject to
+upstream review. Custom repository compatibility is not
+equivalent to official default catalog inclusion.
 
 ### Distribution engineering
 
@@ -1130,3 +1205,11 @@ from current releases.
 </details>
 
 *Design for people. Build for reliability. Improve with evidence.*
+
+
+<details>
+<summary>Previous release references</summary>
+
+- https://github.com/ChristophKomenda/windows2mqtt/releases/tag/v0.3.0-beta.1
+
+</details>
