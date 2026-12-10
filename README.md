@@ -54,6 +54,59 @@ My current focus is the transition from development
 to sustainable distribution, adoption and continuous
 improvement.
 
+### Stable SDK & API compatibility
+
+**Stable public API. Explicit compatibility boundaries.
+Evidence-driven hardware validation.**
+
+The [python-pironman v1.0.0 release](https://github.com/ChristophKomenda/python-pironman/releases/tag/v1.0.0)
+established the stable public SDK compatibility baseline.
+
+[v1.0.1](https://github.com/ChristophKomenda/python-pironman/releases/tag/v1.0.1)
+strengthens hardware model recognition and hardware-specific
+write profile isolation while preserving existing public
+SDK signatures.
+
+| Capability | Developer value |
+| --- | --- |
+| Stable typed Python SDK | Reliable integration development |
+| Four GET and eleven POST endpoints | Explicit hardware API contracts |
+| Five installable CLI commands | Reproducible developer workflows |
+| Read-only write planning | Evaluate hardware controls before execution |
+| Offline compatibility comparisons | Detect endpoint-level planning regressions |
+| Hardware profile isolation | Prevent ambiguous metadata from selecting write profiles |
+| Structured conformance reports | Communicate compatibility evidence |
+| Verified release artifacts | Improve distribution confidence |
+
+#### Latest SDK validation evidence
+
+| Validation | Recorded result |
+| --- | ---: |
+| Pre-patch baseline regression tests | 682/682 |
+| Hardening PR GitHub checks | 14/14 |
+| SDK branch coverage gate | 100% |
+| Physical Pironman 5 Max devices | 2 |
+| Device and SDK combinations | 6/6 |
+| Native HA 2026.11.1 test suites | 8/8 |
+| HA 2026.12.0 import and configuration checks | Passed |
+| Public API snapshot comparison | Passed |
+| Wheel and source archive checksums | Verified |
+
+The validation results describe the documented v1.0.1
+patch candidate and publication scope.
+
+Physical hardware validation remains read-only.
+Experimental write execution and recovery are outside
+the stable public API compatibility promise.
+
+No new hardware support, physical write conformance
+or production SDK upgrade is claimed.
+
+[Explore the SDK](https://github.com/ChristophKomenda/python-pironman) ·
+[Release notes](https://github.com/ChristophKomenda/python-pironman/releases/tag/v1.0.1) ·
+[PyPI](https://pypi.org/project/python-pironman/) ·
+[API conformance](#api-conformance--developer-experience)
+
 ### Product portfolio at a glance
 
 | Portfolio milestone | Status |
@@ -62,7 +115,7 @@ improvement.
 | HACS default catalog inclusions | 1 |
 | Open HACS catalog submissions | 5 |
 | Additional prepared submissions | 2 |
-| Reusable Python SDK and API conformance toolkit | Published |
+| Reusable Python SDK and API conformance toolkit | [Stable v1.0.1](https://github.com/ChristophKomenda/python-pironman/releases/tag/v1.0.1) |
 | Physical hardware and isolated runtime validation | Documented |
 | Manufacturer product evaluation | Invited |
 
@@ -219,7 +272,9 @@ reusable software and measurable engineering quality.
 | Milestone | Evidence |
 | --- | --- |
 | **HACS distribution** | [Official default repository inclusion](https://github.com/hacs/default/pull/12242) |
-| **Published Python SDK** | [python-pironman on PyPI](https://pypi.org/project/python-pironman/) |
+| **Published Python SDK** | [Stable v1.0.1](https://github.com/ChristophKomenda/python-pironman/releases/tag/v1.0.1) · [PyPI](https://pypi.org/project/python-pironman/) |
+| **Stable API compatibility** | Public SDK compatibility baseline, hardware metadata hardening and profile isolation |
+| **SDK maintenance validation** | 14/14 PR checks, 100% SDK branch coverage gate and 6/6 physical device/SDK combinations |
 | **SDK engineering quality** | [100% statement and branch coverage gates passed in v0.8.0](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.8.0) |
 | **Secure software delivery** | [SDK v0.8.0](https://github.com/ChristophKomenda/python-pironman/releases/tag/v0.8.0) and [integration v1.13.2](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/tag/v1.13.2) with verified provenance and SBOMs |
 | **Security remediation** | 57 Dependabot alerts reduced to zero at the recorded integration baseline |
@@ -396,7 +451,9 @@ for standard SDK usage.
 | Verify compatibility | Optional API conformance toolkit |
 | Detect unexpected responses | Security regression and property-based tests |
 | Validate hardware behavior | Reproducible read-only physical validation |
-| Compare vendor releases | Structured compatibility reports |
+| Compare vendor releases | Structured compatibility reports and offline regression comparisons |
+| Plan hardware controls | Read-only write planning with explicit hardware profiles |
+| Handle ambiguous hardware metadata | Conservative model recognition and profile isolation |
 | Verify package integrity | SHA-256 checksums, SBOMs and attestations |
 
 [Explore the SDK](https://github.com/ChristophKomenda/python-pironman) ·
@@ -656,7 +713,8 @@ Historical production validation:
   historical release-specific validation.
 - HACS v1.12.1 uses SDK v0.5.0.
 - The submitted Core candidate uses SDK v0.4.0.
-- SDK v0.8.0 is the latest published SDK; earlier v0.6.0 figures are historical.
+- SDK v1.0.1 is the stable maintenance release recorded on December 9, 2026.
+- SDK v0.8.0 and earlier validation figures are historical, release-specific evidence.
 - Core dependency upgrades remain separate changes.
 - The recorded v1.12.1 evidence does not establish a production upgrade; consult release-specific validation records.
 - Physical SDK validation covers two Pironman 5 Max devices.
