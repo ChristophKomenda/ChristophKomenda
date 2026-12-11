@@ -17,118 +17,121 @@
 
 <!-- PROFILE-BADGES:END -->
 
+**Design for people. Build for reliability. Improve with evidence.**
 
-Design for people. Build for reliability. Improve with evidence.
-
-I turn complex systems into intuitive, reliable and
-maintainable digital products — from the first user
+I turn complex systems into **intuitive, reliable and
+maintainable digital products** — from the first user
 interaction to the verified software release.
 
-My work connects UX/UI design, frontend development,
-e-commerce, product thinking and open-source engineering.
+My work connects **UX/UI design, frontend development,
+e-commerce and product thinking** with open-source engineering.
 
 [**Explore my portfolio**](https://christophkomenda.de) ·
 [View CV (PDF)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf) ·
 [Connect on LinkedIn](https://www.linkedin.com/in/christoph-komenda)
 
-Open to UX/UI, digital product, product ownership,
-frontend and e-commerce opportunities, selected freelance
-projects and open-source collaboration.
+**Open to opportunities** in UX/UI, digital product,
+product ownership, frontend and e-commerce, as well as
+selected freelance projects and open-source collaboration.
 
 ---
 
 ## Explore my work
 
-[UX & E-Commerce](#ux--e-commerce) ·
-[Pironman Ecosystem](#pironman-ecosystem) ·
+**[UX & E-Commerce](#ux--e-commerce)** ·
+**[Pironman Ecosystem](#pironman-ecosystem)** ·
 [Infrastructure](#infrastructure-intelligence) ·
 [Upstream Contributions](#upstream-contributions) ·
 [Skills](#skills--technologies)
+
+- **Hiring or product collaboration?** [Explore selected work](#ux--e-commerce) or [view my CV (PDF)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf).
+- **Looking for software?** [Find the right product](#product-ecosystem).
+- **Interested in engineering quality?** [Explore the SDK and validation evidence](#pironman-ecosystem).
 
 ## At a glance
 
 | Portfolio milestone | Evidence |
 | --- | --- |
-| 8 independently released products | [Product ecosystem](#product-ecosystem) |
-| Stable Python SDK | [python-pironman](https://pypi.org/project/python-pironman/) |
-| Official HACS catalog inclusion | [Pironman integration](https://github.com/hacs/default/pull/12242) |
-| Physical hardware validation | Two Pironman 5 Max devices |
-| Manufacturer collaboration | SunFounder upstream contributions |
-| Product evaluation invitation | Pironman 5 Ultra |
+| **8 independently released products** | [Product ecosystem](#product-ecosystem) |
+| **Stable Python SDK** | [python-pironman](https://pypi.org/project/python-pironman/) |
+| **Official HACS catalog inclusion** | [Pironman integration](https://github.com/hacs/default/pull/12242) |
+| **Physical hardware validation** | Two physical Pironman 5 Max devices |
+| **Manufacturer collaboration** | [SunFounder upstream contributions](#upstream-contributions) |
+| **Product evaluation invitation** | Pironman 5 Ultra |
 
 ## Current focus — December 2026
 
 **From independent product development to ecosystem collaboration.**
 
 My current focus is making digital products easier to
-discover, integrate, validate and maintain.
+**discover, integrate, validate and maintain**.
 
-- Stable Python SDK and API compatibility.
-- Upstream hardware and REST API improvements.
-- Explainable infrastructure diagnostics.
-- Reliable software distribution.
-- Behavior-informed onboarding and documentation.
+- **Stable Python SDK** — reusable API access and compatibility.
+- **Upstream engineering** — hardware and REST API improvements.
+- **Infrastructure intelligence** — explainable diagnostics.
+- **Reliable distribution** — predictable software delivery.
+- **Behavior-informed UX** — onboarding and documentation.
 
 ### SunFounder collaboration
 
-Recent engineering work connects hardware telemetry,
-vendor software, REST APIs and downstream integrations.
+Recent engineering work connects **hardware telemetry,
+vendor software, REST APIs and downstream integrations**.
 
 Current contribution areas include:
 
-- MQTT configuration and connection-test reliability.
-- API metadata and compatibility discovery.
-- Optional NVMe SMART health diagnostics.
-- Storage temperature reporting.
-- Isolated end-to-end integration validation.
-- Reproducible regression and conformance testing.
+- **MQTT configuration and connection-test reliability.**
+- **API metadata and compatibility discovery.**
+- **Optional NVMe SMART health diagnostics.**
+- **Storage temperature reporting.**
+- **Isolated end-to-end integration validation.**
+- **Reproducible regression and conformance testing.**
 
-I have also accepted SunFounder's invitation to evaluate
-the upcoming Pironman 5 Ultra as an experience officer
+I have accepted **SunFounder's invitation to evaluate
+the upcoming Pironman 5 Ultra** as an experience officer
 and independent product reviewer.
 
 The planned evaluation includes hardware usability,
 SDK compatibility, API conformance and potential
 Home Assistant integration support.
 
-Ultra support remains planned, not released.
+**Ultra support remains planned, not released.**
 
-[Explore SunFounder contributions](https://github.com/pulls?q=is%3Apr+author%3AChristophKomenda+org%3Asunfounder)
+**[Explore SunFounder contributions](https://github.com/pulls?q=is%3Apr+author%3AChristophKomenda+org%3Asunfounder)**
 
 ## UX & E-Commerce
 
 **Make complex journeys easier to understand and complete.**
 
-I combine user-centered design, behavior patterns,
-information architecture, frontend implementation
+I combine **user-centered design, behavior patterns
+and information architecture** with frontend implementation
 and measurable business objectives.
 
 | Selected project | Focus |
 | --- | --- |
-| [DNATest.ch](https://dnatest.ch) | E-commerce UX, WooCommerce, SEO and image delivery optimization |
-| [SR Brennholzhandel](https://sr-brennholz.de) | Mobile-first commerce and local customer journeys |
-| [Sabine Hett](https://sabinehett.de) | Structured data, usability and discoverability |
-| [Physio-Aktiv](https://physio-aktiv-ck.de) | Digital presence and accessible information |
-| [React frontend project](https://github.com/ChristophKomenda/final_project) | Component-based frontend development |
+| **[DNATest.ch](https://dnatest.ch)** | E-commerce UX, WooCommerce, SEO and image delivery optimization |
+| **[SR Brennholzhandel](https://sr-brennholz.de)** | Mobile-first commerce and local customer journeys |
+| **[Sabine Hett](https://sabinehett.de)** | Structured data, usability and discoverability |
+| **[Physio-Aktiv](https://physio-aktiv-ck.de)** | Digital presence and accessible information |
+| **[React frontend project](https://github.com/ChristophKomenda/final_project)** | Component-based frontend development |
 
 ### Product design capabilities
 
-- User journeys and behavior-informed design.
-- Information architecture and interaction design.
-- Responsive interfaces and accessibility.
-- E-commerce usability and conversion optimization.
-- Technical SEO and performance optimization.
-- Cross-functional design and engineering.
+- **User journeys** and behavior-informed design.
+- **Information architecture** and interaction design.
+- **Responsive interfaces** and accessibility.
+- **E-commerce usability** and conversion optimization.
+- **Technical SEO** and performance optimization.
+- **Cross-functional collaboration** between design and engineering.
 
-[Explore my design portfolio](https://christophkomenda.de)
+**[Explore my design portfolio](https://christophkomenda.de)**
 
 ## Pironman ecosystem
 
 **Stay aware. Stay prepared. Stay ahead.**
 
-My flagship open-source ecosystem helps users understand
+My flagship open-source ecosystem helps users **understand
 their Raspberry Pi hardware, recognize potential issues
-and respond through native Home Assistant experiences.
+and respond** through native Home Assistant experiences.
 
 [![Integration release](https://img.shields.io/github/v/release/ChristophKomenda/pironman5-homeassistant-container?label=Integration)](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/latest)
 [![Python SDK](https://img.shields.io/pypi/v/python-pironman?label=Python%20SDK)](https://pypi.org/project/python-pironman/)
@@ -149,23 +152,23 @@ flowchart TD
 
 | Component | Purpose |
 | --- | --- |
-| [Home Assistant integration](https://github.com/ChristophKomenda/pironman5-homeassistant-container) | Native hardware monitoring and control |
-| [Python SDK](https://github.com/ChristophKomenda/python-pironman) | Typed, asynchronous API access |
-| [API conformance toolkit](https://github.com/ChristophKomenda/python-pironman) | Compatibility validation and regression detection |
-| [Community apps](https://github.com/ChristophKomenda/home-assistant-apps) | Product discovery and distribution |
+| **[Home Assistant integration](https://github.com/ChristophKomenda/pironman5-homeassistant-container)** | Native hardware monitoring and control |
+| **[Python SDK](https://github.com/ChristophKomenda/python-pironman)** | Typed, asynchronous API access |
+| **[API conformance toolkit](https://github.com/ChristophKomenda/python-pironman)** | Compatibility validation and regression detection |
+| **[Community apps](https://github.com/ChristophKomenda/home-assistant-apps)** | Product discovery and distribution |
 
 ### Designed around user needs
 
 | User need | Product response |
 | --- | --- |
-| Understand hardware health | Native monitoring and dashboards |
-| Recognize unusual behavior | Diagnostic evidence and alerts |
-| Respond proactively | Supported local controls and automations |
-| Get started confidently | Guided onboarding and compatibility information |
-| Extend the ecosystem | Reusable SDK and developer tools |
-| Update with confidence | Regression testing and release evidence |
+| **Understand hardware health** | Native monitoring and dashboards |
+| **Recognize unusual behavior** | Diagnostic evidence and alerts |
+| **Respond proactively** | Supported local controls and automations |
+| **Get started confidently** | Guided onboarding and compatibility information |
+| **Extend the ecosystem** | Reusable SDK and developer tools |
+| **Update with confidence** | Regression testing and release evidence |
 
-[Explore the flagship product](https://github.com/ChristophKomenda/pironman5-homeassistant-container) ·
+**[Explore the flagship product](https://github.com/ChristophKomenda/pironman5-homeassistant-container)** ·
 [Explore the SDK](https://github.com/ChristophKomenda/python-pironman)
 
 <details>
@@ -173,14 +176,14 @@ flowchart TD
 
 ### SDK v1.0.1 recorded validation
 
-- 682/682 pre-patch baseline regression tests.
-- 14/14 hardening PR checks.
-- 100% SDK branch coverage gate.
-- Six successful physical device and SDK combinations.
-- Two physical Pironman 5 Max devices.
-- Verified wheel and source distribution checksums.
+- **682/682** pre-patch baseline regression tests.
+- **14/14** hardening PR checks.
+- **100% SDK branch coverage gate.**
+- **Six successful combinations** of physical devices and SDK versions.
+- **Two physical Pironman 5 Max devices.**
+- **Verified distribution checksums** for wheel and source archives.
 
-Physical validation remains read-only. Experimental write
+**Physical validation remains read-only.** Experimental write
 execution and recovery are outside the stable API promise.
 
 ### Software delivery
@@ -205,19 +208,19 @@ was closed without merge.
 
 ## Product ecosystem
 
-Eight independently released products with complementary
+**Eight independently released products** with complementary
 user experiences and installation paths.
 
 | Product | User value |
 | --- | --- |
-| [Pironman 5](https://github.com/ChristophKomenda/pironman5-homeassistant-container) | Understand and manage Raspberry Pi hardware |
-| [Powerline2MQTT](https://github.com/ChristophKomenda/powerline2mqtt) | Understand powerline network connectivity |
-| [Infrastructure NOC](https://github.com/ChristophKomenda/infrastructure-noc) | Recognize infrastructure health and incidents |
-| [Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor) | Understand distributed Linux infrastructure |
-| [Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt) | Integrate Windows telemetry |
-| [Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node) | Understand local Bitcoin node health |
-| [Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor) | Monitor existing remote Bitcoin nodes |
-| [Linux DNAT Bridge](https://github.com/ChristophKomenda/linux-dnat-bridge) | Understand endpoint connectivity and recovery |
+| **[Pironman 5](https://github.com/ChristophKomenda/pironman5-homeassistant-container)** | Understand and manage Raspberry Pi hardware |
+| **[Powerline2MQTT](https://github.com/ChristophKomenda/powerline2mqtt)** | Understand powerline network connectivity |
+| **[Infrastructure NOC](https://github.com/ChristophKomenda/infrastructure-noc)** | Recognize infrastructure health and incidents |
+| **[Infrastructure HA Monitor](https://github.com/ChristophKomenda/infrastructure-ha-monitor)** | Understand distributed Linux infrastructure |
+| **[Windows2MQTT](https://github.com/ChristophKomenda/windows2mqtt)** | Integrate Windows telemetry |
+| **[Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node)** | Understand local Bitcoin node health |
+| **[Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor)** | Monitor existing remote Bitcoin nodes |
+| **[Linux DNAT Bridge](https://github.com/ChristophKomenda/linux-dnat-bridge)** | Understand endpoint connectivity and recovery |
 
 Each repository provides its own release channels,
 installation instructions and validation boundaries.
@@ -229,34 +232,34 @@ installation instructions and validation boundaries.
 My infrastructure products focus on turning complex
 technical observations into understandable information.
 
-- Adaptive diagnostic baselines.
-- Explainable health assessments.
-- Distributed infrastructure monitoring.
-- Prioritized incidents and advisory recommendations.
-- Native Home Assistant dashboard experiences.
-- Historical observations and connectivity diagnostics.
+- **Adaptive diagnostic baselines.**
+- **Explainable health assessments.**
+- **Distributed infrastructure monitoring.**
+- **Prioritized incidents and advisory recommendations.**
+- **Native Home Assistant dashboard experiences.**
+- **Historical observations and connectivity diagnostics.**
 
-These capabilities help users understand what changed,
-why it may matter and which action to consider next.
+These capabilities help users understand **what changed,
+why it may matter and which action to consider next**.
 
-Diagnostic intelligence remains advisory.
+**Diagnostic intelligence remains advisory.**
 
 ## Community ecosystem
 
 **Discover. Install. Understand. Act.**
 
-The independent Home Assistant Community Apps repository
+The independent **Home Assistant Community Apps repository**
 connects related products through a shared discovery
 and distribution experience.
 
 | Distribution | Designed for |
 | --- | --- |
-| HAOS apps | Supervisor-managed services |
-| Native integrations | Home Assistant device integration |
-| Host tools | External Linux and Windows systems |
-| Developer tools | SDK and compatibility workflows |
+| **HAOS apps** | Supervisor-managed services |
+| **Native integrations** | Home Assistant device integration |
+| **Host tools** | External Linux and Windows systems |
+| **Developer tools** | SDK and compatibility workflows |
 
-[Explore the community ecosystem](https://github.com/ChristophKomenda/home-assistant-apps)
+**[Explore the community ecosystem](https://github.com/ChristophKomenda/home-assistant-apps)**
 
 [![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FChristophKomenda%2Fhome-assistant-apps)
 
@@ -268,20 +271,20 @@ distinct distribution milestones.
 
 ## Upstream contributions
 
-I turn real-world operational friction into reproducible
-findings, focused patches and maintainable improvements.
+I turn real-world operational friction into **reproducible
+findings, focused patches and maintainable improvements**.
 
 | Project | Contribution |
 | --- | --- |
-| [SunFounder sf_rpi_status](https://github.com/sunfounder/sf_rpi_status/pulls?q=is%3Apr+author%3AChristophKomenda) | System, memory, pressure and storage diagnostics |
-| [SunFounder pm_dashboard](https://github.com/sunfounder/pm_dashboard/pulls?q=is%3Apr+author%3AChristophKomenda) | REST API and MQTT reliability |
-| [SunFounder pm_auto](https://github.com/sunfounder/pm_auto) | Hardware diagnostics integration and runtime validation work |
-| [Sendspin Bluetooth Bridge](https://github.com/trudenboy/sendspin-bt-bridge/pulls?q=is%3Apr+author%3AChristophKomenda) | Three merged device lifecycle and interoperability fixes |
-| [Linux Dual WAN Failover](https://github.com/fidpa/linux-dual-wan-failover/pull/9) | IPv6 and dual-stack diagnostics |
-| [Docker Engine / Moby](https://github.com/moby/moby/pull/54372) | Container networking regression proposal |
-| [Pi-hole](https://github.com/pi-hole/docs/pull/1473) | DNS recovery and troubleshooting documentation |
-| [Weishaupt](https://github.com/kraiz/hassio-weishaupt/pulls?q=is%3Apr+author%3AChristophKomenda) | Hardware-validated monitoring contributions |
-| [GroBro](https://github.com/robertzaage/GroBro/releases/tag/v2.8.2) | MQTT security and troubleshooting |
+| **[SunFounder sf_rpi_status](https://github.com/sunfounder/sf_rpi_status/pulls?q=is%3Apr+author%3AChristophKomenda)** | System, memory, pressure and storage diagnostics |
+| **[SunFounder pm_dashboard](https://github.com/sunfounder/pm_dashboard/pulls?q=is%3Apr+author%3AChristophKomenda)** | REST API and MQTT reliability |
+| **[SunFounder pm_auto](https://github.com/sunfounder/pm_auto)** | Hardware diagnostics integration and runtime validation work |
+| **[Sendspin Bluetooth Bridge](https://github.com/trudenboy/sendspin-bt-bridge/pulls?q=is%3Apr+author%3AChristophKomenda)** | Three merged device lifecycle and interoperability fixes |
+| **[Linux Dual WAN Failover](https://github.com/fidpa/linux-dual-wan-failover/pull/9)** | IPv6 and dual-stack diagnostics |
+| **[Docker Engine / Moby](https://github.com/moby/moby/pull/54372)** | Container networking regression proposal |
+| **[Pi-hole](https://github.com/pi-hole/docs/pull/1473)** | DNS recovery and troubleshooting documentation |
+| **[Weishaupt](https://github.com/kraiz/hassio-weishaupt/pulls?q=is%3Apr+author%3AChristophKomenda)** | Hardware-validated monitoring contributions |
+| **[GroBro](https://github.com/robertzaage/GroBro/releases/tag/v2.8.2)** | MQTT security and troubleshooting |
 
 ```mermaid
 flowchart LR
@@ -292,32 +295,32 @@ flowchart LR
     E --> A
 ```
 
-Contribution, merge, published release and production
-deployment are separate milestones.
+**Contribution, merge, published release and production
+deployment are separate milestones.**
 
-[View external pull requests](https://github.com/pulls?q=is%3Apr+author%3AChristophKomenda+-user%3AChristophKomenda)
+**[View external pull requests](https://github.com/pulls?q=is%3Apr+author%3AChristophKomenda+-user%3AChristophKomenda)**
 
 ## Skills & technologies
 
 | Discipline | Capabilities |
 | --- | --- |
-| UX/UI & Product Design | Figma, Adobe CC, prototyping, behavior design, accessibility |
-| Frontend | HTML, CSS, JavaScript, React, Web Components |
-| E-Commerce | WordPress, WooCommerce, Shopify, Salesforce Commerce Cloud |
-| Product Management | Requirements, prioritization, product strategy, stakeholder collaboration |
-| SEO & Analytics | Schema.org, GA4, GTM, Core Web Vitals, CRO |
-| Software Engineering | Python, asyncio, REST APIs, typed SDKs |
-| Infrastructure & IoT | Linux, Docker, MQTT, Raspberry Pi, Home Assistant |
-| Quality Engineering | pytest, Hypothesis, regression testing, API conformance |
-| Secure Delivery | GitHub Actions, CI/CD, SBOMs, provenance, dependency auditing |
+| **UX/UI & Product Design** | Figma, Adobe CC, prototyping, behavior design, accessibility |
+| **Frontend** | HTML, CSS, JavaScript, React, Web Components |
+| **E-Commerce** | WordPress, WooCommerce, Shopify, Salesforce Commerce Cloud |
+| **Product Management** | Requirements, prioritization, product strategy, stakeholder collaboration |
+| **SEO & Analytics** | Schema.org, GA4, GTM, Core Web Vitals, CRO |
+| **Software Engineering** | Python, asyncio, REST APIs, typed SDKs |
+| **Infrastructure & IoT** | Linux, Docker, MQTT, Raspberry Pi, Home Assistant |
+| **Quality Engineering** | pytest, Hypothesis, regression testing, API conformance |
+| **Secure Delivery** | GitHub Actions, CI/CD, SBOMs, provenance, dependency auditing |
 
 ### Professional development
 
-- Google UX Design
-- Meta Front-End Developer
-- Google Digital Marketing & E-Commerce
-- Google Project Management
-- UC Davis SEO
+- **Google UX Design**
+- **Meta Front-End Developer**
+- **Google Digital Marketing & E-Commerce**
+- **Google Project Management**
+- **UC Davis SEO**
 - OfG design and digital development studies
 
 [View professional experience and qualifications](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf)
@@ -329,10 +332,14 @@ deployment are separate milestones.
 I connect user-centered design with practical implementation
 and evidence-based product development.
 
-My goal is not simply to ship more features. It is to make
-useful products easier to discover, adopt, trust and maintain.
+My goal is not simply to ship more features.
+
+**I make useful products easier to discover, adopt,
+trust and maintain.**
 
 ## Let's build something useful
+
+**Explore my work, discuss a product idea or get in touch.**
 
 [Portfolio](https://christophkomenda.de) ·
 [CV](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf) ·
