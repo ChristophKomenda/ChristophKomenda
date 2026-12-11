@@ -1,6 +1,6 @@
 # Christoph Komenda
 
-**UX/UI Designer · Digital Product Engineer · Open Source Contributor**
+**UX/UI Designer · Frontend & E-Commerce · Digital Product Development · Open Source Contributor**
 
 <!-- PROFILE-BADGES:START -->
 
@@ -17,86 +17,66 @@
 
 <!-- PROFILE-BADGES:END -->
 
-**Design for people. Build for reliability. Improve with evidence.**
+## I make complex digital products easier to use, trust and maintain.
 
-I turn complex systems into **intuitive, reliable and
-maintainable digital products** — from the first user
-interaction to the verified software release.
+From **user-centered interfaces and e-commerce journeys**
+to **open-source software running on real hardware**,
+I connect design, engineering and product thinking.
 
-My work connects **UX/UI design, frontend development,
-e-commerce and product thinking** with open-source engineering.
-
-[**Explore my portfolio**](https://christophkomenda.de) ·
+**[Explore my portfolio →](https://christophkomenda.de)** ·
 [View CV (PDF)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf) ·
 [Connect on LinkedIn](https://www.linkedin.com/in/christoph-komenda)
 
-**Open to opportunities** in UX/UI, digital product,
-product ownership, frontend and e-commerce, as well as
-selected freelance projects and open-source collaboration.
+**Built for real users. Validated on real hardware.**
+
+[Official HACS inclusion](https://github.com/hacs/default/pull/12242) ·
+[Stable Python SDK](https://pypi.org/project/python-pironman/) ·
+[Upstream contributions](#upstream-contributions)
+
+## Start here
+
+| Interested in… | Explore |
+| --- | --- |
+| **Design, hiring or digital products** | [UX & E-Commerce →](#ux--e-commerce) |
+| **Home Assistant, IoT and Python** | [Pironman ecosystem →](#pironman-ecosystem) |
+| **Infrastructure and security observability** | [Product ecosystem →](#product-ecosystem) |
+
+**Open to opportunities** in UX/UI, frontend, e-commerce,
+digital product development and product ownership,
+as well as selected freelance projects and open-source collaboration.
 
 ---
 
-## Explore my work
+## Featured work
 
-**[UX & E-Commerce](#ux--e-commerce)** ·
-**[Pironman Ecosystem](#pironman-ecosystem)** ·
-[Infrastructure](#infrastructure-intelligence) ·
-[Upstream Contributions](#upstream-contributions) ·
-[Skills](#skills--technologies)
+### [DNATest.ch](https://dnatest.ch)
 
-- **Hiring or product collaboration?** [Explore selected work](#ux--e-commerce) or [view my CV (PDF)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf).
-- **Looking for software?** [Find the right product](#product-ecosystem).
-- **Interested in engineering quality?** [Explore the SDK and validation evidence](#pironman-ecosystem).
+**Make digital commerce easier to discover and use.**
 
-## At a glance
+E-commerce UX, WooCommerce, technical SEO,
+performance and optimized image delivery.
 
-| Portfolio milestone | Evidence |
-| --- | --- |
-| **8 independently released products** | [Product ecosystem](#product-ecosystem) |
-| **Stable Python SDK** | [python-pironman](https://pypi.org/project/python-pironman/) |
-| **Official HACS catalog inclusion** | [Pironman integration](https://github.com/hacs/default/pull/12242) |
-| **Physical hardware validation** | Two physical Pironman 5 Max devices |
-| **Manufacturer collaboration** | [SunFounder upstream contributions](#upstream-contributions) |
-| **Product evaluation invitation** | Pironman 5 Ultra |
+[Explore the website →](https://dnatest.ch)
 
-## Current focus — December 2026
+### [Pironman ecosystem](#pironman-ecosystem)
 
-**From independent product development to ecosystem collaboration.**
+**From hardware telemetry to meaningful user experiences.**
 
-My current focus is making digital products easier to
-**discover, integrate, validate and maintain**.
+Native Home Assistant integration, a stable Python SDK,
+API conformance tooling and physical hardware validation.
 
-- **Stable Python SDK** — reusable API access and compatibility.
-- **Upstream engineering** — hardware and REST API improvements.
-- **Infrastructure intelligence** — explainable diagnostics.
-- **Reliable distribution** — predictable software delivery.
-- **Behavior-informed UX** — onboarding and documentation.
+[Explore the ecosystem →](#pironman-ecosystem)
 
-### SunFounder collaboration
+### [Linux Firewall Monitor](https://github.com/ChristophKomenda/linux-firewall-monitor)
 
-Recent engineering work connects **hardware telemetry,
-vendor software, REST APIs and downstream integrations**.
+**Know when your Linux security posture changes.**
 
-Current contribution areas include:
+Observe selected firewall, SSH and Docker exposure indicators
+without modifying firewall rules.
 
-- **MQTT configuration and connection-test reliability.**
-- **API metadata and compatibility discovery.**
-- **Optional NVMe SMART health diagnostics.**
-- **Storage temperature reporting.**
-- **Isolated end-to-end integration validation.**
-- **Reproducible regression and conformance testing.**
+[Explore security observability →](https://github.com/ChristophKomenda/linux-firewall-monitor)
 
-I have accepted **SunFounder's invitation to evaluate
-the upcoming Pironman 5 Ultra** as an experience officer
-and independent product reviewer.
-
-The planned evaluation includes hardware usability,
-SDK compatibility, API conformance and potential
-Home Assistant integration support.
-
-**Ultra support remains planned, not released.**
-
-**[Explore SunFounder contributions](https://github.com/pulls?q=is%3Apr+author%3AChristophKomenda+org%3Asunfounder)**
+---
 
 ## UX & E-Commerce
 
@@ -127,7 +107,7 @@ and measurable business objectives.
 
 ## Pironman ecosystem
 
-**Stay aware. Stay prepared. Stay ahead.**
+**Understand hardware health before small issues become bigger problems.**
 
 My flagship open-source ecosystem helps users **understand
 their Raspberry Pi hardware, recognize potential issues
@@ -208,8 +188,7 @@ was closed without merge.
 
 ## Product ecosystem
 
-**Eight independently released products** with complementary
-user experiences and installation paths.
+Find the right tool for your hardware, network or host.
 
 | Product | User value |
 | --- | --- |
@@ -221,6 +200,7 @@ user experiences and installation paths.
 | **[Bitcoin Pi Node](https://github.com/ChristophKomenda/bitcoin-pi-node)** | Understand local Bitcoin node health |
 | **[Bitcoin Node Monitor](https://github.com/ChristophKomenda/bitcoin-node-monitor)** | Monitor existing remote Bitcoin nodes |
 | **[Linux DNAT Bridge](https://github.com/ChristophKomenda/linux-dnat-bridge)** | Understand endpoint connectivity and recovery |
+| **[Linux Firewall Monitor](https://github.com/ChristophKomenda/linux-firewall-monitor)** | Observe firewall, SSH and Docker exposure indicators without modifying firewall rules |
 
 Each repository provides its own release channels,
 installation instructions and validation boundaries.
@@ -243,6 +223,45 @@ These capabilities help users understand **what changed,
 why it may matter and which action to consider next**.
 
 **Diagnostic intelligence remains advisory.**
+
+## Current focus — December 2026
+
+**From independent product development to ecosystem collaboration.**
+
+My current focus is making digital products easier to
+**discover, integrate, validate and maintain**.
+
+- **Stable Python SDK** — reusable API access and compatibility.
+- **Upstream engineering** — hardware and REST API improvements.
+- **Infrastructure intelligence** — explainable diagnostics.
+- **Reliable distribution** — predictable software delivery.
+- **Behavior-informed UX** — onboarding and documentation.
+
+### SunFounder collaboration
+
+Recent engineering work connects **hardware telemetry,
+vendor software, REST APIs and downstream integrations**.
+
+Current contribution areas include:
+
+- **MQTT configuration and connection-test reliability.**
+- **API metadata and compatibility discovery.**
+- **Optional NVMe SMART health diagnostics.**
+- **Storage temperature reporting.**
+- **Isolated end-to-end integration validation.**
+- **Reproducible regression and conformance testing.**
+
+I have accepted **SunFounder's invitation to evaluate
+the upcoming Pironman 5 Ultra** as an experience officer
+and independent product reviewer.
+
+The planned evaluation includes hardware usability,
+SDK compatibility, API conformance and potential
+Home Assistant integration support.
+
+**Ultra support remains planned, not released.**
+
+**[Explore SunFounder contributions](https://github.com/pulls?q=is%3Apr+author%3AChristophKomenda+org%3Asunfounder)**
 
 ## Community ecosystem
 
