@@ -2,6 +2,22 @@
 
 **UX/UI Designer · Digital Product Engineer · Open Source Contributor**
 
+<!-- PROFILE-BADGES:START -->
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-007ec6?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://christophkomenda.de)
+[![CV](https://img.shields.io/badge/CV-View_PDF-555555?style=flat-square)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/christoph-komenda)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ChristophKomenda)
+
+[![HACS](https://img.shields.io/badge/HACS-Default-41BDF5?style=flat-square&logo=homeassistant&logoColor=white)](https://github.com/hacs/default/pull/12242)
+[![Integration Release](https://img.shields.io/github/v/release/ChristophKomenda/pironman5-homeassistant-container?style=flat-square&label=Integration)](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/latest)
+[![Python SDK](https://img.shields.io/pypi/v/python-pironman?style=flat-square&logo=python&logoColor=white&label=Python%20SDK)](https://pypi.org/project/python-pironman/)
+[![Python Quality](https://github.com/ChristophKomenda/pironman5-homeassistant-container/actions/workflows/python-quality.yml/badge.svg?branch=main)](https://github.com/ChristophKomenda/pironman5-homeassistant-container/actions/workflows/python-quality.yml)
+[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FChristophKomenda%2Fpironman5-homeassistant-container%2Fcoverage-badges%2Fbadges%2Fha-coverage.json&style=flat-square&cacheSeconds=300)](https://github.com/ChristophKomenda/pironman5-homeassistant-container/actions/workflows/python-quality.yml)
+
+<!-- PROFILE-BADGES:END -->
+
+
 Design for people. Build for reliability. Improve with evidence.
 
 I turn complex systems into intuitive, reliable and
