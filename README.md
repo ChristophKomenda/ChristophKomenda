@@ -23,6 +23,9 @@ From **user-centered interfaces and e-commerce journeys**
 to **open-source software running on real hardware**,
 I connect design, engineering and product thinking.
 
+I believe technology should give people **clarity, confidence
+and control** — not more complexity.
+
 **[Explore my portfolio →](https://christophkomenda.de)** ·
 [View CV (PDF)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf) ·
 [Connect on LinkedIn](https://www.linkedin.com/in/christoph-komenda)
@@ -116,6 +119,16 @@ and respond** through native Home Assistant experiences.
 [![Integration release](https://img.shields.io/github/v/release/ChristophKomenda/pironman5-homeassistant-container?label=Integration)](https://github.com/ChristophKomenda/pironman5-homeassistant-container/releases/latest)
 [![Python SDK](https://img.shields.io/pypi/v/python-pironman?label=Python%20SDK)](https://pypi.org/project/python-pironman/)
 [![HACS](https://img.shields.io/badge/HACS-Default-41BDF5)](https://github.com/hacs/default/pull/12242)
+
+### Built from curiosity. Improved through evidence.
+
+What began with a desire to better understand my own Raspberry Pi
+hardware grew into an open-source ecosystem connecting hardware,
+APIs and everyday user experiences.
+
+That same curiosity drives my work with the open-source community
+and hardware manufacturers: turning real problems into improvements
+that others can benefit from.
 
 ### From hardware to user experience
 
@@ -348,17 +361,21 @@ deployment are separate milestones.**
 
 **Understand → Design → Build → Validate → Secure → Improve**
 
-I connect user-centered design with practical implementation
-and evidence-based product development.
+I enjoy exploring how things work, asking why they could work better,
+and turning what I learn into something useful for others.
 
-My goal is not simply to ship more features.
+For me, good design and reliable engineering share the same purpose:
+helping people feel more confident in the technology they use.
 
 **I make useful products easier to discover, adopt,
 trust and maintain.**
 
 ## Let's build something useful
 
-**Explore my work, discuss a product idea or get in touch.**
+Whether you are exploring a project, facing a technical challenge
+or working on a new digital product, I would love to exchange ideas.
+
+**Explore my work, share your perspective or build something together.**
 
 [Portfolio](https://christophkomenda.de) ·
 [CV](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf) ·
@@ -386,4 +403,4 @@ current releases.
 
 *Design for people. Build for reliability. Improve with evidence.*
 
-Last profile update: December 11, 2026.
+Last profile update: December 12, 2026.
