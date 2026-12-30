@@ -5,6 +5,7 @@
 <!-- PROFILE-BADGES:START -->
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-007ec6?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://christophkomenda.de)
+[![Open Source Portal](https://img.shields.io/badge/Open_Source-Explore_Ecosystem-086b61?style=flat-square&logo=github&logoColor=white)](https://christophkomenda.github.io/)
 [![CV](https://img.shields.io/badge/CV-View_PDF-555555?style=flat-square)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/christoph-komenda)
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ChristophKomenda)
@@ -20,29 +21,32 @@
 ## I make complex digital products easier to use, trust and maintain.
 
 From **user-centered interfaces and e-commerce journeys**
-to **open-source software running on real hardware**,
+to **local-first software running on real hardware**,
 I connect design, engineering and product thinking.
 
 I believe technology should give people **clarity, confidence
 and control** — not more complexity.
 
-**[Explore my portfolio →](https://christophkomenda.de)** ·
-[View CV (PDF)](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf) ·
-[Connect on LinkedIn](https://www.linkedin.com/in/christoph-komenda)
+**[Explore my design portfolio →](https://christophkomenda.de)** ·
+**[Explore the open-source ecosystem →](https://christophkomenda.github.io/)**
 
 **Built for real users. Validated on real hardware.**
 
-[Official HACS inclusion](https://github.com/hacs/default/pull/12242) ·
-[Stable Python SDK](https://pypi.org/project/python-pironman/) ·
+[9 integrations in the HACS default catalog](https://github.com/ChristophKomenda/home-assistant-apps#hacs-distribution-status) ·
+[12 projects in one directory](https://christophkomenda.github.io/) ·
+[Stable Python SDK on PyPI](https://pypi.org/project/python-pironman/) ·
 [Upstream contributions](#upstream-contributions)
+
+*Distribution snapshot: December 29, 2026. Individual release and validation boundaries apply.*
 
 ## Start here
 
 | Interested in… | Explore |
 | --- | --- |
-| **Design, hiring or digital products** | [UX & E-Commerce →](#ux--e-commerce) |
-| **Home Assistant, IoT and Python** | [Pironman ecosystem →](#pironman-ecosystem) |
-| **Infrastructure and security observability** | [Product ecosystem →](#product-ecosystem) |
+| **Design, hiring or digital products** | [Portfolio](https://christophkomenda.de) · [UX & E-Commerce](#ux--e-commerce) |
+| **Home Assistant, IoT and Python** | [Pironman ecosystem](#pironman-ecosystem) |
+| **Open-source tools and documentation** | [Explore the project portal](https://christophkomenda.github.io/) |
+| **Collaborate, share feedback or support** | [Community ecosystem](#community-ecosystem) · [GitHub Sponsors](https://github.com/sponsors/ChristophKomenda) |
 
 **Open to opportunities** in UX/UI, frontend, e-commerce,
 digital product development and product ownership,
@@ -201,7 +205,14 @@ was closed without merge.
 
 ## Product ecosystem
 
-Find the right tool for your hardware, network or host.
+**Understand your systems. Solve real problems. Stay in control.**
+
+Find the right tool for your hardware, network or host in the
+[**Open Source Ecosystem portal →**](https://christophkomenda.github.io/).
+
+Search and filter the independent projects, discover HACS integrations,
+and access installation guides, releases and community discussions in one place.
+Public GitHub metadata is refreshed by an automated GitHub Pages workflow.
 
 | Product | User value |
 | --- | --- |
@@ -217,6 +228,10 @@ Find the right tool for your hardware, network or host.
 
 Each repository provides its own release channels,
 installation instructions and validation boundaries.
+The [Python SDK](https://github.com/ChristophKomenda/python-pironman),
+[Home Assistant Community Apps](https://github.com/ChristophKomenda/home-assistant-apps)
+and [React frontend project](https://github.com/ChristophKomenda/final_project)
+complete the twelve-project directory.
 
 ## Infrastructure intelligence
 
@@ -249,6 +264,8 @@ My current focus is making digital products easier to
 - **Infrastructure intelligence** — explainable diagnostics.
 - **Reliable distribution** — predictable software delivery.
 - **Behavior-informed UX** — onboarding and documentation.
+- **Open-source discovery and collaboration** — a shared project portal,
+  Discussions, contribution guidance and clearer support pathways.
 
 ### SunFounder collaboration
 
@@ -295,11 +312,28 @@ and distribution experience.
 
 [![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FChristophKomenda%2Fhome-assistant-apps)
 
-Official HACS inclusion, custom repository compatibility,
-stable releases and submitted catalog proposals are
-distinct distribution milestones.
+As of December 29, 2026, nine native integrations in this ecosystem
+are included in the HACS default catalog. Catalog inclusion, stable integrations,
+Supervisor app packages and physical hardware validation remain distinct milestones.
 
-[View current HACS submissions](https://github.com/hacs/default/pulls?q=is%3Apr+author%3AChristophKomenda)
+[Distribution overview](https://github.com/ChristophKomenda/home-assistant-apps#hacs-distribution-status) ·
+[View HACS contributions](https://github.com/hacs/default/pulls?q=is%3Apr+author%3AChristophKomenda)
+
+### Community and contributor experience
+
+My twelve projects now provide consistent community entry points:
+GitHub Discussions, issue and pull request templates, contribution guidance,
+support documentation and security reporting information.
+
+| If you want to… | Start here |
+| --- | --- |
+| Discover or install a tool | [Project portal](https://christophkomenda.github.io/) |
+| Ask a question or share ideas | Open Discussions in the relevant project |
+| Report a reproducible issue or contribute code | Follow the project's issue templates and contributing guide |
+| Support maintenance and hardware validation | [GitHub Sponsors](https://github.com/sponsors/ChristophKomenda) |
+
+Feedback, reproducible bug reports, hardware testing and documentation
+contributions are welcome; sponsorship is always voluntary.
 
 ## Upstream contributions
 
@@ -377,15 +411,19 @@ or working on a new digital product, I would love to exchange ideas.
 
 **Explore my work, share your perspective or build something together.**
 
-[Portfolio](https://christophkomenda.de) ·
+[Design portfolio](https://christophkomenda.de) ·
+[Open-source ecosystem](https://christophkomenda.github.io/) ·
 [CV](https://christophkomenda.de/wp-content/uploads/2026/10/CV_Christoph_Komenda.pdf) ·
 [LinkedIn](https://www.linkedin.com/in/christoph-komenda) ·
 [Repositories](https://github.com/ChristophKomenda?tab=repositories)
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ChristophKomenda)
 
-Voluntary sponsorship supports hardware compatibility
-testing, documentation and sustainable open-source maintenance.
+If my work has helped you save time, understand a system or improve your own project,
+consider supporting continued development. Sponsorship helps fund compatibility
+testing, reliable releases, documentation and sustainable maintenance.
+
+**Use it. Share it. Improve it. Support it.**
 
 ---
 
@@ -403,4 +441,4 @@ current releases.
 
 *Design for people. Build for reliability. Improve with evidence.*
 
-Last profile update: December 12, 2026.
+Last profile update: December 30, 2026.
